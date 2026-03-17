@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "DebugBuddy datasets for error detection research"
+title: "DebugBuddy Evaluation Datasets"
+version: v1.0.0
+authors:
+- name: "Georgia Correia"
+- name: "Sania Correia"
+- name: "Clarissa Lopes"
+date-released: 2026-03-17
+doi: 10.5281/zenodo.XXXXXXX  
+
+

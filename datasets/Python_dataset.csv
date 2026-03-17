@@ -1,0 +1,501 @@
+error_id,language,source,category_id,category_name,buggy_code,error_message,why_this_category_occurs,explanation,fixed_code
+PY001,Python,Dataset,1,NameError,print(x),NameError: name 'x' is not defined,Variable used before definition,Python cannot find variable in the current scope,x = 10; print(x)
+PY002,Python,Dataset,1,NameError,total = a + b,NameError: name 'a' is not defined,Variable not initialized,Variable must be defined before use,a = 5; b = 3; total = a + b
+PY003,Python,Dataset,1,NameError,for i in range(n): print(i),NameError: name 'n' is not defined,Loop variable not declared,Loop requires a defined range variable,n = 5; for i in range(n): print(i)
+PY004,Python,Dataset,1,NameError,print(count),NameError: name 'count' is not defined,Variable referenced before assignment,Interpreter cannot locate variable,count = 0; print(count)
+PY005,Python,Dataset,1,NameError,result = num1 + num2,NameError: name 'num1' is not defined,Undefined variable used,Variables must exist before operations,num1 = 4; num2 = 6; result = num1 + num2
+PY006,Python,Dataset,1,NameError,print(data),NameError: name 'data' is not defined,Variable never declared,Program references non-existent variable,"data = ""Hello""; print(data)"
+PY007,Python,Dataset,1,NameError,"if flag: print(""Yes"")",NameError: name 'flag' is not defined,Condition variable missing,Conditional statements require defined variables,"flag = True; print(""Yes"")"
+PY008,Python,Dataset,1,NameError,print(score),NameError: name 'score' is not defined,Variable missing,Interpreter cannot resolve variable,score = 90; print(score)
+PY009,Python,Dataset,1,NameError,print(price),NameError: name 'price' is not defined,Undefined variable reference,Python variables must be declared first,price = 200; print(price)
+PY010,Python,Dataset,1,NameError,print(user),NameError: name 'user' is not defined,Variable not defined,The program attempts to access an undefined variable,"user = ""Admin""; print(user)"
+PY011,Python,Dataset,1,NameError,print(age),NameError: name 'age' is not defined,Variable used before assignment,Interpreter cannot find variable in the program,age = 21; print(age)
+PY012,Python,Dataset,1,NameError,print(height),NameError: name 'height' is not defined,Variable never declared,Python requires variables to be defined before use,height = 170; print(height)
+PY013,Python,Dataset,1,NameError,print(weight),NameError: name 'weight' is not defined,Undefined variable reference,Program attempts to access variable that does not exist,weight = 65; print(weight)
+PY014,Python,Dataset,1,NameError,print(balance),NameError: name 'balance' is not defined,Variable missing in code,Interpreter cannot resolve identifier,balance = 1000; print(balance)
+PY015,Python,Dataset,1,NameError,print(product),NameError: name 'product' is not defined,Variable not initialized,Variable must be declared before use,"product = ""Laptop""; print(product)"
+PY016,Python,Dataset,1,NameError,print(order_id),NameError: name 'order_id' is not defined,Undefined variable,Variable referenced before assignment,order_id = 101; print(order_id)
+PY017,Python,Dataset,1,NameError,print(city),NameError: name 'city' is not defined,Variable not created,Python cannot locate variable in scope,"city = ""Mumbai""; print(city)"
+PY018,Python,Dataset,1,NameError,print(country),NameError: name 'country' is not defined,Variable missing,Variable must exist before printing,"country = ""India""; print(country)"
+PY019,Python,Dataset,1,NameError,print(language),NameError: name 'language' is not defined,Variable not defined,Interpreter cannot resolve variable name,"language = ""Python""; print(language)"
+PY020,Python,Dataset,1,NameError,print(status),NameError: name 'status' is not defined,Undefined variable usage,Program references a variable that has not been created,"status = ""Active""; print(status)"
+PY021,Python,Dataset,1,NameError,print(username),NameError: name 'username' is not defined,Variable not declared,Interpreter cannot find variable in the program,"username = ""sania""; print(username)"
+PY022,Python,Dataset,1,NameError,print(password),NameError: name 'password' is not defined,Variable used before definition,Python requires variables to be initialized first,"password = ""1234""; print(password)"
+PY023,Python,Dataset,1,NameError,print(email),NameError: name 'email' is not defined,Variable missing,Program references an undefined variable,"email = ""test@email.com""; print(email)"
+PY024,Python,Dataset,1,NameError,print(phone),NameError: name 'phone' is not defined,Variable not defined,Interpreter cannot locate identifier,"phone = ""9876543210""; print(phone)"
+PY025,Python,Dataset,1,NameError,print(address),NameError: name 'address' is not defined,Variable never initialized,Variable must be created before use,"address = ""Mumbai""; print(address)"
+PY026,Python,Dataset,1,NameError,print(state),NameError: name 'state' is not defined,Variable undefined,Python cannot resolve variable name,"state = ""Maharashtra""; print(state)"
+PY027,Python,Dataset,1,NameError,print(country_code),NameError: name 'country_code' is not defined,Variable missing,Program attempts to use undefined variable,"country_code = ""+91""; print(country_code)"
+PY028,Python,Dataset,1,NameError,print(account_balance),NameError: name 'account_balance' is not defined,Variable not initialized,Interpreter cannot resolve variable,account_balance = 5000; print(account_balance)
+PY029,Python,Dataset,1,NameError,print(file_path),NameError: name 'file_path' is not defined,Variable not declared,Variable referenced before assignment,"file_path = ""/home/data""; print(file_path)"
+PY030,Python,Dataset,1,NameError,print(server),NameError: name 'server' is not defined,Variable missing,Program tries to access undefined variable,"server = ""localhost""; print(server)"
+PY031,Python,Dataset,1,NameError,print(host),NameError: name 'host' is not defined,Variable not declared,Interpreter cannot locate the variable in memory,"host = ""127.0.0.1""; print(host)"
+PY032,Python,Dataset,1,NameError,print(port),NameError: name 'port' is not defined,Variable used before assignment,Variable must be defined before printing,port = 8080; print(port)
+PY033,Python,Dataset,1,NameError,print(database),NameError: name 'database' is not defined,Variable missing,Python program references an undefined variable,"database = ""test_db""; print(database)"
+PY034,Python,Dataset,1,NameError,print(filename),NameError: name 'filename' is not defined,Variable never initialized,Variable should be declared before use,"filename = ""data.txt""; print(filename)"
+PY035,Python,Dataset,1,NameError,print(filepath),NameError: name 'filepath' is not defined,Undefined variable usage,Interpreter cannot resolve variable,"filepath = ""/home/file.txt""; print(filepath)"
+PY036,Python,Dataset,1,NameError,print(config),NameError: name 'config' is not defined,Variable not defined,Program attempts to access non-existing variable,"config = {""debug"":True}; print(config)"
+PY037,Python,Dataset,1,NameError,print(token),NameError: name 'token' is not defined,Variable not initialized,Variable must exist before usage,"token = ""abc123""; print(token)"
+PY038,Python,Dataset,1,NameError,print(session),NameError: name 'session' is not defined,Missing variable declaration,Python cannot find variable in scope,"session = ""active""; print(session)"
+PY039,Python,Dataset,1,NameError,print(timeout),NameError: name 'timeout' is not defined,Variable undefined,Program references variable that was never declared,timeout = 30; print(timeout)
+PY040,Python,Dataset,1,NameError,print(limit),NameError: name 'limit' is not defined,Variable used before definition,Interpreter cannot resolve identifier,limit = 100; print(limit)
+PY041,Python,Dataset,1,NameError,print(index),NameError: name 'index' is not defined,Variable not declared,Interpreter cannot find the variable in the program,index = 0; print(index)
+PY042,Python,Dataset,1,NameError,print(counter),NameError: name 'counter' is not defined,Variable used before assignment,Variable must be defined before use,counter = 1; print(counter)
+PY043,Python,Dataset,1,NameError,print(flag_value),NameError: name 'flag_value' is not defined,Variable missing,Program tries to access undefined variable,flag_value = True; print(flag_value)
+PY044,Python,Dataset,1,NameError,print(max_limit),NameError: name 'max_limit' is not defined,Variable never initialized,Python requires variables to be created before use,max_limit = 100; print(max_limit)
+PY045,Python,Dataset,1,NameError,print(min_limit),NameError: name 'min_limit' is not defined,Undefined variable reference,Interpreter cannot resolve identifier,min_limit = 1; print(min_limit)
+PY046,Python,Dataset,1,NameError,print(user_id),NameError: name 'user_id' is not defined,Variable not declared,Variable must exist before printing,user_id = 1001; print(user_id)
+PY047,Python,Dataset,1,NameError,print(order_number),NameError: name 'order_number' is not defined,Variable not initialized,Program references a variable that was never defined,order_number = 500; print(order_number)
+PY048,Python,Dataset,1,NameError,print(product_id),NameError: name 'product_id' is not defined,Variable missing,Python interpreter cannot locate variable,product_id = 200; print(product_id)
+PY049,Python,Dataset,1,NameError,print(file_name),NameError: name 'file_name' is not defined,Variable undefined,Interpreter cannot resolve variable name,"file_name = ""report.txt""; print(file_name)"
+PY050,Python,Dataset,1,NameError,print(folder),NameError: name 'folder' is not defined,Variable not defined,Program attempts to access undefined variable,"folder = ""Documents""; print(folder)"
+PY051,Python,Dataset,1,NameError,print(directory),NameError: name 'directory' is not defined,Variable not declared,Interpreter cannot locate the variable,"directory = ""data""; print(directory)"
+PY052,Python,Dataset,1,NameError,print(module),NameError: name 'module' is not defined,Variable used before assignment,Variable must be initialized first,"module = ""math""; print(module)"
+PY053,Python,Dataset,1,NameError,print(version),NameError: name 'version' is not defined,Undefined variable reference,Program attempts to use non-existing variable,"version = ""1.0""; print(version)"
+PY054,Python,Dataset,1,NameError,print(environment),NameError: name 'environment' is not defined,Variable missing,Python cannot resolve variable name,"environment = ""dev""; print(environment)"
+PY055,Python,Dataset,1,NameError,print(mode),NameError: name 'mode' is not defined,Variable not initialized,Variable should exist before printing,"mode = ""test""; print(mode)"
+PY056,Python,Dataset,1,NameError,print(server_name),NameError: name 'server_name' is not defined,Variable undefined,Interpreter cannot resolve identifier,"server_name = ""api""; print(server_name)"
+PY057,Python,Dataset,1,NameError,print(database_name),NameError: name 'database_name' is not defined,Variable not declared,Program references undefined variable,"database_name = ""users""; print(database_name)"
+PY058,Python,Dataset,1,NameError,print(api_key),NameError: name 'api_key' is not defined,Variable missing,Python cannot find the variable in scope,"api_key = ""ABC123""; print(api_key)"
+PY059,Python,Dataset,1,NameError,print(secret),NameError: name 'secret' is not defined,Variable never defined,Variable must be created before usage,"secret = ""token""; print(secret)"
+PY060,Python,Dataset,1,NameError,print(path),NameError: name 'path' is not defined,Undefined variable,Interpreter cannot resolve variable,"path = ""/home""; print(path)"
+PY061,Python,Dataset,1,NameError,print(filename_path),NameError: name 'filename_path' is not defined,Variable used before definition,Program tries to access non-existing variable,"filename_path = ""data.csv""; print(filename_path)"
+PY062,Python,Dataset,1,NameError,print(package),NameError: name 'package' is not defined,Variable missing,Interpreter cannot locate variable,"package = ""numpy""; print(package)"
+PY063,Python,Dataset,1,NameError,print(library),NameError: name 'library' is not defined,Variable not initialized,Python requires variables to be defined first,"library = ""pandas""; print(library)"
+PY064,Python,Dataset,1,NameError,print(tool),NameError: name 'tool' is not defined,Undefined variable reference,Program attempts to access variable before declaration,"tool = ""git""; print(tool)"
+PY065,Python,Dataset,1,NameError,print(status_code),NameError: name 'status_code' is not defined,Variable missing,Interpreter cannot resolve variable,status_code = 200; print(status_code)
+PY066,Python,Dataset,1,NameError,print(response),NameError: name 'response' is not defined,Variable not defined,Python cannot locate the variable,"response = ""ok""; print(response)"
+PY067,Python,Dataset,1,NameError,print(result_value),NameError: name 'result_value' is not defined,Variable not declared,Variable must be created before use,result_value = 42; print(result_value)
+PY068,Python,Dataset,1,NameError,print(metric),NameError: name 'metric' is not defined,Undefined variable usage,Program references variable that does not exist,"metric = ""accuracy""; print(metric)"
+PY069,Python,Dataset,1,NameError,print(parameter),NameError: name 'parameter' is not defined,Variable missing,Interpreter cannot resolve identifier,"parameter = ""alpha""; print(parameter)"
+PY070,Python,Dataset,1,NameError,print(setting),NameError: name 'setting' is not defined,Variable not initialized,Variable referenced before assignment,"setting = ""enabled""; print(setting)"
+PY071,Python,Dataset,1,NameError,print(option),NameError: name 'option' is not defined,Variable not declared,Interpreter cannot find variable,"option = ""A""; print(option)"
+PY072,Python,Dataset,1,NameError,print(choice),NameError: name 'choice' is not defined,Variable used before assignment,Variable must be defined before use,"choice = ""yes""; print(choice)"
+PY073,Python,Dataset,1,NameError,print(limit_value),NameError: name 'limit_value' is not defined,Variable missing,Program references undefined variable,limit_value = 50; print(limit_value)
+PY074,Python,Dataset,1,NameError,print(threshold),NameError: name 'threshold' is not defined,Variable not initialized,Variable must exist before printing,threshold = 10; print(threshold)
+PY075,Python,Dataset,1,NameError,print(speed),NameError: name 'speed' is not defined,Undefined variable usage,Interpreter cannot resolve identifier,speed = 60; print(speed)
+PY076,Python,Dataset,1,NameError,print(distance),NameError: name 'distance' is not defined,Variable missing,Python cannot locate variable,distance = 100; print(distance)
+PY077,Python,Dataset,1,NameError,print(time),NameError: name 'time' is not defined,Variable undefined,Variable referenced before assignment,time = 5; print(time)
+PY078,Python,Dataset,1,NameError,print(day),NameError: name 'day' is not defined,Variable not declared,Interpreter cannot find identifier,"day = ""Monday""; print(day)"
+PY079,Python,Dataset,1,NameError,print(month),NameError: name 'month' is not defined,Variable missing,Program tries to access undefined variable,"month = ""June""; print(month)"
+PY080,Python,Dataset,1,NameError,print(year),NameError: name 'year' is not defined,Variable not initialized,Variable must be created before use,year = 2024; print(year)
+PY081,Python,Dataset,1,NameError,print(hour),NameError: name 'hour' is not defined,Undefined variable reference,Interpreter cannot resolve variable,hour = 10; print(hour)
+PY082,Python,Dataset,1,NameError,print(minute),NameError: name 'minute' is not defined,Variable missing,Program references undefined variable,minute = 30; print(minute)
+PY083,Python,Dataset,1,NameError,print(second),NameError: name 'second' is not defined,Variable not defined,Python cannot locate variable,second = 45; print(second)
+PY084,Python,Dataset,1,NameError,print(color),NameError: name 'color' is not defined,Variable not declared,Interpreter cannot resolve variable,"color = ""blue""; print(color)"
+PY085,Python,Dataset,1,NameError,print(size),NameError: name 'size' is not defined,Variable missing,Variable referenced before assignment,"size = ""medium""; print(size)"
+PY086,Python,Dataset,1,NameError,print(shape),NameError: name 'shape' is not defined,Variable not initialized,Program attempts to access undefined variable,"shape = ""circle""; print(shape)"
+PY087,Python,Dataset,1,NameError,print(model),NameError: name 'model' is not defined,Undefined variable,Interpreter cannot find variable,"model = ""AI""; print(model)"
+PY088,Python,Dataset,1,NameError,print(device),NameError: name 'device' is not defined,Variable missing,Variable must be defined first,"device = ""Laptop""; print(device)"
+PY089,Python,Dataset,1,NameError,print(sensor),NameError: name 'sensor' is not defined,Variable not declared,Python cannot resolve variable name,"sensor = ""temp""; print(sensor)"
+PY090,Python,Dataset,1,NameError,print(signal),NameError: name 'signal' is not defined,Variable undefined,Program references variable before creation,"signal = ""on""; print(signal)"
+PY091,Python,Dataset,1,NameError,print(channel),NameError: name 'channel' is not defined,Variable missing,Interpreter cannot find identifier,channel = 5; print(channel)
+PY092,Python,Dataset,1,NameError,print(volume),NameError: name 'volume' is not defined,Variable not initialized,Variable must be declared before use,volume = 10; print(volume)
+PY093,Python,Dataset,1,NameError,print(level),NameError: name 'level' is not defined,Variable not defined,Interpreter cannot resolve variable,level = 3; print(level)
+PY094,Python,Dataset,1,NameError,print(rank),NameError: name 'rank' is not defined,Variable missing,Program tries to access undefined variable,rank = 1; print(rank)
+PY095,Python,Dataset,1,NameError,print(position),NameError: name 'position' is not defined,Variable undefined,Variable referenced before assignment,"position = ""top""; print(position)"
+PY096,Python,Dataset,1,NameError,print(stage),NameError: name 'stage' is not defined,Variable not declared,Interpreter cannot locate variable,"stage = ""start""; print(stage)"
+PY097,Python,Dataset,1,NameError,print(step),NameError: name 'step' is not defined,Variable missing,Python cannot resolve variable name,step = 1; print(step)
+PY098,Python,Dataset,1,NameError,print(score_value),NameError: name 'score_value' is not defined,Variable not initialized,Program attempts to use undefined variable,score_value = 95; print(score_value)
+PY099,Python,Dataset,1,NameError,print(point),NameError: name 'point' is not defined,Variable undefined,Interpreter cannot resolve identifier,point = 10; print(point)
+PY100,Python,Dataset,1,NameError,print(rate),NameError: name 'rate' is not defined,Variable not declared,Variable must be defined before use,rate = 5; print(rate)
+PY101,Python,Dataset,2,TypeError,"result = ""5"" + 10","TypeError: can only concatenate str (not ""int"") to str",Mixing string and integer,Python cannot add different data types directly,"result = int(""5"") + 10"
+PY102,Python,Dataset,2,TypeError,"total = 10 + ""20""",TypeError: unsupported operand type(s) for +: 'int' and 'str',Integer added with string,Different data types used in operation,"total = 10 + int(""20"")"
+PY103,Python,Dataset,2,TypeError,print(len(100)),TypeError: object of type 'int' has no len(),len() used on integer,len() works only on iterable objects,print(len(str(100)))
+PY104,Python,Dataset,2,TypeError,"num = int(""abc"") + 5",TypeError: unsupported operand type,Invalid conversion used,String not convertible properly,"num = 5 + int(""10"")"
+PY105,Python,Dataset,2,TypeError,"value = ""Age: "" + 25","TypeError: can only concatenate str (not ""int"") to str",Concatenation of string and int,Both values must be strings,"value = ""Age: "" + str(25)"
+PY106,Python,Dataset,2,TypeError,for i in 10: print(i),TypeError: 'int' object is not iterable,Loop used on integer,for loop needs iterable object,for i in range(10): print(i)
+PY107,Python,Dataset,2,TypeError,"print(""Score: "" + 90)","TypeError: can only concatenate str (not ""int"") to str",String and int concatenation,Python requires same datatype,"print(""Score: "" + str(90))"
+PY108,Python,Dataset,2,TypeError,list_sum = sum(5),TypeError: 'int' object is not iterable,sum() expects iterable,Passing integer instead of list,list_sum = sum([5])
+PY109,Python,Dataset,2,TypeError,max_val = max(10),TypeError: 'int' object is not iterable,max() expects iterable,Function needs list/tuple,max_val = max([10])
+PY110,Python,Dataset,2,TypeError,"result = 10 * ""2.5""",TypeError: can't multiply sequence by non-int,String multiplied incorrectly,Invalid multiplication,"result = 10 * float(""2.5"")"
+PY111,Python,Dataset,2,TypeError,print(sorted(100)),TypeError: 'int' object is not iterable,sorted() used on integer,sorted() requires iterable,print(sorted([100]))
+PY112,Python,Dataset,2,TypeError,"data = {""a"":1}; print(data + 5)",TypeError: unsupported operand type(s),Dictionary with integer operation,Incompatible datatypes,"print(data[""a""] + 5)"
+PY113,Python,Dataset,2,TypeError,result = 5 + None,TypeError: unsupported operand type(s) for +,None used in arithmetic,None cannot be used in math,result = 5 + 0
+PY114,Python,Dataset,2,TypeError,print(len(True)),TypeError: object of type 'bool' has no len(),len() used on boolean,Boolean not iterable,print(len(str(True)))
+PY115,Python,Dataset,2,TypeError,"numbers = [1,2,3]; numbers(0)",TypeError: 'list' object is not callable,List used like function,Parentheses used instead of index,numbers[0]
+PY116,Python,Dataset,2,TypeError,"value = abs(""10"")",TypeError: bad operand type for abs(),abs() used on string,abs() expects numeric value,"value = abs(int(""10""))"
+PY117,Python,Dataset,2,TypeError,"result = ""Total: "" + 45","TypeError: can only concatenate str (not ""int"") to str",String + integer concatenation,Datatypes mismatch,"result = ""Total: "" + str(45)"
+PY118,Python,Dataset,2,TypeError,"print(round(""3.5""))",TypeError: type str doesn't define round,round() used on string,round() expects number,"print(round(float(""3.5"")))"
+PY119,Python,Dataset,2,TypeError,"value = int([1,2])",TypeError: int() argument must be string or number,List passed to int(),Invalid datatype conversion,"value = int(""12"")"
+PY120,Python,Dataset,2,TypeError,"result = ""5"" - 3",TypeError: unsupported operand type(s) for -,Subtraction between str and int,Incompatible datatypes,"result = int(""5"") - 3"
+PY121,Python,Dataset,2,TypeError,"result = ""10"" * ""2""",TypeError: can't multiply sequence by non-int of type 'str',String multiplied with string,Multiplication requires integer or numeric type,"result = int(""10"") * int(""2"")"
+PY122,Python,Dataset,2,TypeError,print(len(5.5)),TypeError: object of type 'float' has no len(),len() used on float,len() works only on iterable objects,print(len(str(5.5)))
+PY123,Python,Dataset,2,TypeError,"data = (1,2,3); data(1)",TypeError: 'tuple' object is not callable,Tuple used like function,Parentheses used instead of indexing,data[1]
+PY124,Python,Dataset,2,TypeError,value = float([10]),TypeError: float() argument must be a string or number,List passed to float(),Conversion requires numeric/string value,"value = float(""10"")"
+PY125,Python,Dataset,2,TypeError,"result = 7 + ""3.5""",TypeError: unsupported operand type(s) for +,Integer added with string,Datatype mismatch,"result = 7 + float(""3.5"")"
+PY126,Python,Dataset,2,TypeError,print(sorted(True)),TypeError: 'bool' object is not iterable,sorted() used on boolean,Boolean is not iterable,print(sorted([True]))
+PY127,Python,Dataset,2,TypeError,print(max(True)),TypeError: 'bool' object is not iterable,max() expects iterable,Boolean not iterable,"print(max([True, False]))"
+PY128,Python,Dataset,2,TypeError,"numbers=[1,2,3]; numbers + 5","TypeError: can only concatenate list (not ""int"") to list",List with integer addition,Incompatible operation,numbers.append(5)
+PY129,Python,Dataset,2,TypeError,print(min(10)),TypeError: 'int' object is not iterable,min() requires iterable,Integer passed incorrectly,print(min([10]))
+PY130,Python,Dataset,2,TypeError,"print(sum(""123""))",TypeError: unsupported operand type(s),sum() expects numeric iterable,String elements not numeric,"print(sum([1,2,3]))"
+PY131,Python,Dataset,2,TypeError,"result = ""price"" + 100","TypeError: can only concatenate str (not ""int"") to str",Concatenation of string and integer,Datatypes incompatible,"result = ""price"" + str(100)"
+PY132,Python,Dataset,2,TypeError,"value = pow(""2"",3)",TypeError: unsupported operand type,pow() expects numeric types,String used instead of number,"value = pow(2,3)"
+PY133,Python,Dataset,2,TypeError,"print(range(""10""))",TypeError: 'str' object cannot be interpreted as an integer,range() requires integer,String passed instead of integer,"print(range(int(""10"")))"
+PY134,Python,Dataset,2,TypeError,print(abs([5])),TypeError: bad operand type for abs(),abs() used on list,Function expects numeric value,print(abs(5))
+PY135,Python,Dataset,2,TypeError,"data = {""a"":1}; data(""a"")",TypeError: 'dict' object is not callable,Dictionary used like function,Parentheses instead of key indexing,"data[""a""]"
+PY136,Python,Dataset,2,TypeError,"result = ""value"" / 2",TypeError: unsupported operand type(s) for /,Division with string,Arithmetic requires numbers,"result = len(""value"") / 2"
+PY137,Python,Dataset,2,TypeError,"print(round(""7""))",TypeError: type str doesn't define round,round() used on string,Function expects numeric input,"print(round(int(""7"")))"
+PY138,Python,Dataset,2,TypeError,total = sum(None),TypeError: 'NoneType' object is not iterable,None passed to sum(),sum() requires iterable values,total = sum([0])
+PY139,Python,Dataset,2,TypeError,print(list(5)),TypeError: 'int' object is not iterable,list() used on integer,list() requires iterable object,"print(list(""5""))"
+PY140,Python,Dataset,2,TypeError,"result = ""3"" ** 2",TypeError: unsupported operand type(s) for **,Power operation with string,Numeric types required,"result = int(""3"") ** 2"
+PY141,Python,Dataset,2,TypeError,"result = ""8"" + 2.5","TypeError: can only concatenate str (not ""float"") to str",String concatenated with float,Different datatypes cannot be concatenated,"result = float(""8"") + 2.5"
+PY142,Python,Dataset,2,TypeError,print(len(None)),TypeError: object of type 'NoneType' has no len(),len() used on None,None is not iterable,print(len(str(None)))
+PY143,Python,Dataset,2,TypeError,"data = [1,2,3]; print(data + ""4"")","TypeError: can only concatenate list (not ""str"") to list",List concatenated with string,Datatypes incompatible,data.append(4); print(data)
+PY144,Python,Dataset,2,TypeError,"result = 5 / ""2""",TypeError: unsupported operand type(s) for /,Division with string,Arithmetic requires numeric types,"result = 5 / int(""2"")"
+PY145,Python,Dataset,2,TypeError,print(sum(True)),TypeError: 'bool' object is not iterable,Boolean passed to sum(),sum() requires iterable values,print(sum([True]))
+PY146,Python,Dataset,2,TypeError,"value = pow([2],3)",TypeError: unsupported operand type,pow() used with list,Numeric values required,"value = pow(2,3)"
+PY147,Python,Dataset,2,TypeError,print(max(None)),TypeError: 'NoneType' object is not iterable,max() requires iterable,None passed incorrectly,print(max([0]))
+PY148,Python,Dataset,2,TypeError,"numbers=[1,2,3]; numbers - 1",TypeError: unsupported operand type(s) for -,Subtraction with list,Arithmetic not supported on list,numbers.remove(1)
+PY149,Python,Dataset,2,TypeError,"print(min(""123""))",TypeError: '<' not supported between instances,Comparison inside min invalid,Characters compared incorrectly,"print(min([1,2,3]))"
+PY150,Python,Dataset,2,TypeError,"result = ""data"" % 2",TypeError: not all arguments converted,Modulo formatting mismatch,Incorrect formatting operation,"result = ""data %d"" % 2"
+PY151,Python,Dataset,2,TypeError,print(sorted(3.14)),TypeError: 'float' object is not iterable,sorted() used on float,sorted() needs iterable,print(sorted([3.14]))
+PY152,Python,Dataset,2,TypeError,"value = abs(""20"")",TypeError: bad operand type for abs(),abs() used on string,Numeric argument required,"value = abs(int(""20""))"
+PY153,Python,Dataset,2,TypeError,"result = True + ""5""",TypeError: unsupported operand type(s),Boolean with string operation,Datatype mismatch,"result = int(True) + int(""5"")"
+PY154,Python,Dataset,2,TypeError,print(round([5.6])),TypeError: type list doesn't define round,round() used on list,round() requires number,print(round(5.6))
+PY155,Python,Dataset,2,TypeError,"data={""x"":5}; print(data + [1])",TypeError: unsupported operand type,Dictionary with list addition,Incompatible datatypes,"print(data[""x""] + 1)"
+PY156,Python,Dataset,2,TypeError,"result = ""hello"" - ""h""",TypeError: unsupported operand type(s) for -,Subtraction between strings,Operation not supported,"result = ""hello"".replace(""h"","""")"
+PY157,Python,Dataset,2,TypeError,print(range(3.5)),TypeError: 'float' object cannot be interpreted as integer,Float passed to range(),range() expects integer,print(range(int(3.5)))
+PY158,Python,Dataset,2,TypeError,"result = [1,2] * ""3""",TypeError: can't multiply sequence by non-int,List multiplied by string,Multiplier must be integer,"result = [1,2] * 3"
+PY159,Python,Dataset,2,TypeError,"print(sum({""a"":1}))",TypeError: unsupported operand type,sum() used on dictionary keys,Numeric iterable required,print(sum([1]))
+PY160,Python,Dataset,2,TypeError,print(list(None)),TypeError: 'NoneType' object is not iterable,list() used on None,None is not iterable,"print(list(""None""))"
+PY161,Python,Dataset,2,TypeError,"result = ""12"" / 3",TypeError: unsupported operand type(s) for /,Division between string and integer,Arithmetic requires numeric types,"result = int(""12"") / 3"
+PY162,Python,Dataset,2,TypeError,print(len(5)),TypeError: object of type 'int' has no len(),len() used on integer,len() works only on iterable objects,print(len(str(5)))
+PY163,Python,Dataset,2,TypeError,value = int(None),TypeError: int() argument must be string or number,None passed to int(),Conversion requires numeric/string value,"value = int(""0"")"
+PY164,Python,Dataset,2,TypeError,"print(max(""hello"",5))",TypeError: '>' not supported between instances,Comparison between str and int,Datatypes incompatible,"print(max(5,3))"
+PY165,Python,Dataset,2,TypeError,"result = ""score"" + True","TypeError: can only concatenate str (not ""bool"") to str",String concatenated with boolean,Datatypes mismatch,"result = ""score"" + str(True)"
+PY166,Python,Dataset,2,TypeError,print(sum(3.5)),TypeError: 'float' object is not iterable,sum() requires iterable,Float passed incorrectly,print(sum([3.5]))
+PY167,Python,Dataset,2,TypeError,"numbers=[1,2]; numbers * ""2""",TypeError: can't multiply sequence by non-int,List multiplied with string,Multiplier must be integer,numbers * 2
+PY168,Python,Dataset,2,TypeError,print(sorted(None)),TypeError: 'NoneType' object is not iterable,sorted() used on None,None not iterable,print(sorted([0]))
+PY169,Python,Dataset,2,TypeError,"print(min(3, ""2""))",TypeError: '<' not supported between instances,Comparison between int and string,Datatype mismatch,"print(min(3,2))"
+PY170,Python,Dataset,2,TypeError,"result = abs(""15"")",TypeError: bad operand type for abs(),abs() used on string,Function expects numeric value,"result = abs(int(""15""))"
+PY171,Python,Dataset,2,TypeError,"print(round(""4.2""))",TypeError: type str doesn't define round,round() used on string,Numeric value required,"print(round(float(""4.2"")))"
+PY172,Python,Dataset,2,TypeError,"data={""a"":1}; print(len(data + {}))",TypeError: unsupported operand type,Dictionary addition,Dictionaries cannot be added,print(len(data))
+PY173,Python,Dataset,2,TypeError,"result = 10 ** ""2""",TypeError: unsupported operand type(s) for **,Power operation with string,Exponent must be numeric,"result = 10 ** int(""2"")"
+PY174,Python,Dataset,2,TypeError,print(list(3.14)),TypeError: 'float' object is not iterable,list() used on float,Iterable required,"print(list(""3.14""))"
+PY175,Python,Dataset,2,TypeError,print(range(True)),TypeError: 'bool' object cannot be interpreted as integer,Boolean used in range(),range() expects integer,print(range(int(True)))
+PY176,Python,Dataset,2,TypeError,"numbers=[1,2]; numbers / 2",TypeError: unsupported operand type(s) for /,Division on list,Arithmetic not supported on list,result = [n/2 for n in numbers]
+PY177,Python,Dataset,2,TypeError,"print(sum({""a"":5}))",TypeError: unsupported operand type,sum() used on dictionary,Keys not numeric iterable,print(sum([5]))
+PY178,Python,Dataset,2,TypeError,value = float(None),TypeError: float() argument must be string or number,None passed to float(),Invalid datatype conversion,value = float(0)
+PY179,Python,Dataset,2,TypeError,"print(max([1,2], ""3""))",TypeError: '>' not supported between instances,Comparison between list and string,Incompatible datatypes,"print(max([1,2,3]))"
+PY180,Python,Dataset,2,TypeError,"result = ""value"" * 2.5",TypeError: can't multiply sequence by non-int,String multiplied by float,Multiplier must be integer,"result = ""value"" * 2"
+PY181,Python,Dataset,2,TypeError,"result = ""9"" - 4",TypeError: unsupported operand type(s) for -,Subtraction between string and integer,Arithmetic requires numeric types,"result = int(""9"") - 4"
+PY182,Python,Dataset,2,TypeError,print(len(False)),TypeError: object of type 'bool' has no len(),len() used on boolean,Boolean is not iterable,print(len(str(False)))
+PY183,Python,Dataset,2,TypeError,value = int([5]),TypeError: int() argument must be string or number,List passed to int(),Invalid datatype conversion,"value = int(""5"")"
+PY184,Python,Dataset,2,TypeError,"print(max(""5"", 10))",TypeError: '>' not supported between instances,Comparison between str and int,Incompatible datatypes,"print(max(5,10))"
+PY185,Python,Dataset,2,TypeError,"result = ""data"" + None","TypeError: can only concatenate str (not ""NoneType"") to str",String concatenated with None,Datatypes incompatible,"result = ""data"" + str(None)"
+PY186,Python,Dataset,2,TypeError,print(sum(True)),TypeError: 'bool' object is not iterable,Boolean passed to sum(),sum() requires iterable,print(sum([True]))
+PY187,Python,Dataset,2,TypeError,"numbers=[1,2]; numbers ** 2",TypeError: unsupported operand type(s) for **,Power operation on list,Arithmetic not supported on list,numbers = [n**2 for n in numbers]
+PY188,Python,Dataset,2,TypeError,print(sorted(10.5)),TypeError: 'float' object is not iterable,sorted() used on float,sorted() requires iterable,print(sorted([10.5]))
+PY189,Python,Dataset,2,TypeError,print(min(None)),TypeError: 'NoneType' object is not iterable,None passed to min(),Function requires iterable,print(min([0]))
+PY190,Python,Dataset,2,TypeError,"result = abs(""30"")",TypeError: bad operand type for abs(),abs() used on string,Numeric argument required,"result = abs(int(""30""))"
+PY191,Python,Dataset,2,TypeError,print(round([3.2])),TypeError: type list doesn't define round,round() used on list,round() requires numeric value,print(round(3.2))
+PY192,Python,Dataset,2,TypeError,"data={""a"":1}; data + {""b"":2}",TypeError: unsupported operand type(s),Dictionary addition attempted,Dictionaries cannot be added,"data.update({""b"":2})"
+PY193,Python,Dataset,2,TypeError,"result = 2 ** ""3""",TypeError: unsupported operand type(s) for **,Power operation with string,Exponent must be numeric,"result = 2 ** int(""3"")"
+PY194,Python,Dataset,2,TypeError,print(list(True)),TypeError: 'bool' object is not iterable,list() used on boolean,Iterable required,print(list(str(True)))
+PY195,Python,Dataset,2,TypeError,"print(range(""5""))",TypeError: 'str' object cannot be interpreted as integer,String passed to range(),range() expects integer,"print(range(int(""5"")))"
+PY196,Python,Dataset,2,TypeError,"numbers=[2,4]; numbers + 3","TypeError: can only concatenate list (not ""int"") to list",List concatenated with integer,Datatypes incompatible,numbers.append(3)
+PY197,Python,Dataset,2,TypeError,"print(sum({""x"":10}))",TypeError: unsupported operand type,sum() used on dictionary keys,Numeric iterable required,print(sum([10]))
+PY198,Python,Dataset,2,TypeError,value = float([3]),TypeError: float() argument must be string or number,List passed to float(),Invalid datatype conversion,"value = float(""3"")"
+PY199,Python,Dataset,2,TypeError,"print(max([1,2], 3))",TypeError: '>' not supported between instances,Comparison between list and int,Datatype mismatch,"print(max([1,2,3]))"
+PY200,Python,Dataset,2,TypeError,"result = ""hello"" * 2.5",TypeError: can't multiply sequence by non-int,String multiplied by float,Multiplier must be integer,"result = ""hello"" * 2"
+PY201,Python,Dataset,3,IndexError,"numbers=[1,2,3]; print(numbers[5])",IndexError: list index out of range,Index greater than list size,Trying to access element beyond list length,print(numbers[2])
+PY202,Python,Dataset,3,IndexError,"data=[""a"",""b""]; print(data[3])",IndexError: list index out of range,Invalid index used,List contains fewer elements,print(data[1])
+PY203,Python,Dataset,3,IndexError,"items=[10,20]; print(items[2])",IndexError: list index out of range,Index exceeds list limit,Access outside list boundary,print(items[1])
+PY204,Python,Dataset,3,IndexError,arr=[5]; print(arr[1]),IndexError: list index out of range,Only one element in list,Index beyond available elements,print(arr[0])
+PY205,Python,Dataset,3,IndexError,"values=[3,6,9]; print(values[4])",IndexError: list index out of range,Index beyond length,Attempting invalid index,print(values[2])
+PY206,Python,Dataset,3,IndexError,"nums=[1,2]; nums.pop(5)",IndexError: pop index out of range,Pop called with invalid index,List index does not exist,nums.pop(1)
+PY207,Python,Dataset,3,IndexError,"arr=[7,8,9]; del arr[4]",IndexError: list assignment index out of range,Delete using invalid index,Element not present,del arr[2]
+PY208,Python,Dataset,3,IndexError,"letters=[""x"",""y""]; print(letters[10])",IndexError: list index out of range,Index too large,Accessing nonexistent element,print(letters[1])
+PY209,Python,Dataset,3,IndexError,"nums=[2,4,6]; nums[5]=10",IndexError: list assignment index out of range,Assigning to invalid index,Index outside list,nums.append(10)
+PY210,Python,Dataset,3,IndexError,arr=[]; print(arr[0]),IndexError: list index out of range,Accessing empty list,No elements exist,arr=[0]; print(arr[0])
+PY211,Python,Dataset,3,IndexError,data=[1]; data.pop(2),IndexError: pop index out of range,Pop index invalid,Only one element exists,data.pop(0)
+PY212,Python,Dataset,3,IndexError,"values=[1,2,3]; print(values[3])",IndexError: list index out of range,Index equal to length,Valid index range smaller,print(values[2])
+PY213,Python,Dataset,3,IndexError,"arr=[9,8]; arr.insert(5,10); print(arr[5])",IndexError: list index out of range,Accessing inserted index wrongly,Element not inserted there,print(arr[2])
+PY214,Python,Dataset,3,IndexError,"nums=[1,2]; print(nums[-5])",IndexError: list index out of range,Negative index exceeds limit,Absolute index beyond size,print(nums[-1])
+PY215,Python,Dataset,3,IndexError,"items=[3,4]; items.pop(3)",IndexError: pop index out of range,Invalid pop index,Index greater than list length,items.pop(1)
+PY216,Python,Dataset,3,IndexError,"arr=[5,6]; print(arr[10])",IndexError: list index out of range,Index far beyond size,Accessing non-existent element,print(arr[1])
+PY217,Python,Dataset,3,IndexError,"data=[1,2,3]; del data[5]",IndexError: list assignment index out of range,Deleting invalid index,Element not available,del data[2]
+PY218,Python,Dataset,3,IndexError,nums=[7]; print(nums[2]),IndexError: list index out of range,Index greater than length,Only one element present,print(nums[0])
+PY219,Python,Dataset,3,IndexError,"arr=[2,4]; arr[3]=8",IndexError: list assignment index out of range,Assignment beyond list,Invalid index position,arr.append(8)
+PY220,Python,Dataset,3,IndexError,"values=[10,20]; print(values[5])",IndexError: list index out of range,Index outside range,Access beyond list boundary,print(values[1])
+PY221,Python,Dataset,3,IndexError,"letters=[""a""]; print(letters[2])",IndexError: list index out of range,Index exceeds size,Only one element present,print(letters[0])
+PY222,Python,Dataset,3,IndexError,"nums=[1,2,3]; nums.pop(10)",IndexError: pop index out of range,Pop with invalid index,Index not available,nums.pop(2)
+PY223,Python,Dataset,3,IndexError,"arr=[1,2]; print(arr[3])",IndexError: list index out of range,Index exceeds length,Access outside boundary,print(arr[1])
+PY224,Python,Dataset,3,IndexError,values=[5]; values[2]=10,IndexError: list assignment index out of range,Invalid assignment index,Position not present,values.append(10)
+PY225,Python,Dataset,3,IndexError,"nums=[1,2]; del nums[4]",IndexError: list assignment index out of range,Delete invalid index,Element not present,del nums[1]
+PY226,Python,Dataset,3,IndexError,"arr=[3,6]; print(arr[8])",IndexError: list index out of range,Index beyond size,Accessing invalid position,print(arr[1])
+PY227,Python,Dataset,3,IndexError,items=[9]; items.pop(3),IndexError: pop index out of range,Invalid pop index,List shorter than index,items.pop(0)
+PY228,Python,Dataset,3,IndexError,"data=[4,5]; data[6]=7",IndexError: list assignment index out of range,Assignment to invalid index,Index not in list,data.append(7)
+PY229,Python,Dataset,3,IndexError,"arr=[7,8,9]; print(arr[9])",IndexError: list index out of range,Index too large,Position beyond list length,print(arr[2])
+PY230,Python,Dataset,3,IndexError,nums=[0]; print(nums[3]),IndexError: list index out of range,Index outside list,Only one element exists,print(nums[0])
+PY231,Python,Dataset,3,IndexError,"values=[2,4]; values.pop(4)",IndexError: pop index out of range,Invalid pop index,Index not available,values.pop(1)
+PY232,Python,Dataset,3,IndexError,"arr=[1,3]; print(arr[5])",IndexError: list index out of range,Index too large,Access outside list boundary,print(arr[1])
+PY233,Python,Dataset,3,IndexError,nums=[8]; nums[4]=10,IndexError: list assignment index out of range,Assignment beyond list,Index not available,nums.append(10)
+PY234,Python,Dataset,3,IndexError,"data=[1,2]; print(data[6])",IndexError: list index out of range,Index greater than length,Access invalid element,print(data[1])
+PY235,Python,Dataset,3,IndexError,arr=[5]; del arr[3],IndexError: list assignment index out of range,Delete invalid index,Element not present,del arr[0]
+PY236,Python,Dataset,3,IndexError,"nums=[2,3]; nums.pop(7)",IndexError: pop index out of range,Pop index invalid,Index outside range,nums.pop(1)
+PY237,Python,Dataset,3,IndexError,values=[9]; print(values[2]),IndexError: list index out of range,Index exceeds length,Only one element exists,print(values[0])
+PY238,Python,Dataset,3,IndexError,"arr=[4,6]; arr[5]=9",IndexError: list assignment index out of range,Assignment beyond list,Invalid index,arr.append(9)
+PY239,Python,Dataset,3,IndexError,"nums=[1,5]; print(nums[9])",IndexError: list index out of range,Index outside list,Access invalid position,print(nums[1])
+PY240,Python,Dataset,3,IndexError,data=[7]; data.pop(5),IndexError: pop index out of range,Pop with invalid index,Index greater than length,data.pop(0)
+PY241,Python,Dataset,3,IndexError,"nums=[1,2,3]; print(nums[7])",IndexError: list index out of range,Index greater than list size,Access beyond list boundary,print(nums[2])
+PY242,Python,Dataset,3,IndexError,"data=[""x""]; print(data[3])",IndexError: list index out of range,Index exceeds list length,Element does not exist,print(data[0])
+PY243,Python,Dataset,3,IndexError,"arr=[5,6]; arr.pop(4)",IndexError: pop index out of range,Invalid pop index,Pop used with non-existent index,arr.pop(1)
+PY244,Python,Dataset,3,IndexError,values=[9]; values[2]=10,IndexError: list assignment index out of range,Assignment to invalid index,List position not available,values.append(10)
+PY245,Python,Dataset,3,IndexError,"letters=[""a"",""b""]; print(letters[4])",IndexError: list index out of range,Index too large,Access outside valid range,print(letters[1])
+PY246,Python,Dataset,3,IndexError,arr=[7]; del arr[2],IndexError: list assignment index out of range,Delete invalid index,Index beyond list length,del arr[0]
+PY247,Python,Dataset,3,IndexError,"nums=[3,4]; print(nums[5])",IndexError: list index out of range,Index outside list,Attempt to access invalid position,print(nums[1])
+PY248,Python,Dataset,3,IndexError,data=[1]; data.pop(3),IndexError: pop index out of range,Pop with invalid index,Element does not exist,data.pop(0)
+PY249,Python,Dataset,3,IndexError,"arr=[2,5]; arr[3]=7",IndexError: list assignment index out of range,Assignment beyond list,Invalid index position,arr.append(7)
+PY250,Python,Dataset,3,IndexError,values=[4]; print(values[2]),IndexError: list index out of range,Index exceeds list size,Accessing element not present,print(values[0])
+PY251,Python,Dataset,3,IndexError,"nums=[1,2]; del nums[6]",IndexError: list assignment index out of range,Deleting invalid index,Index outside list boundary,del nums[1]
+PY252,Python,Dataset,3,IndexError,arr=[8]; arr.pop(5),IndexError: pop index out of range,Pop index invalid,Index greater than size,arr.pop(0)
+PY253,Python,Dataset,3,IndexError,"data=[3,6]; print(data[9])",IndexError: list index out of range,Index far beyond size,Access invalid element,print(data[1])
+PY254,Python,Dataset,3,IndexError,nums=[2]; nums[3]=5,IndexError: list assignment index out of range,Invalid assignment index,Position not present,nums.append(5)
+PY255,Python,Dataset,3,IndexError,"arr=[7,9]; print(arr[4])",IndexError: list index out of range,Index outside list,Attempt invalid access,print(arr[1])
+PY256,Python,Dataset,3,IndexError,values=[6]; del values[3],IndexError: list assignment index out of range,Delete invalid index,Element not present,del values[0]
+PY257,Python,Dataset,3,IndexError,nums=[5]; nums.pop(4),IndexError: pop index out of range,Pop with invalid index,Index does not exist,nums.pop(0)
+PY258,Python,Dataset,3,IndexError,"arr=[2,4]; arr[6]=9",IndexError: list assignment index out of range,Assignment beyond list,Invalid index,arr.append(9)
+PY259,Python,Dataset,3,IndexError,data=[10]; print(data[5]),IndexError: list index out of range,Index too large,Access beyond boundary,print(data[0])
+PY260,Python,Dataset,3,IndexError,nums=[3]; del nums[8],IndexError: list assignment index out of range,Delete invalid index,Index beyond range,del nums[0]
+PY261,Python,Dataset,3,IndexError,arr=[1]; arr.pop(6),IndexError: pop index out of range,Invalid pop index,Element not available,arr.pop(0)
+PY262,Python,Dataset,3,IndexError,"values=[5,6]; print(values[10])",IndexError: list index out of range,Index beyond size,Access invalid element,print(values[1])
+PY263,Python,Dataset,3,IndexError,nums=[2]; nums[4]=7,IndexError: list assignment index out of range,Assignment invalid,Index outside list,nums.append(7)
+PY264,Python,Dataset,3,IndexError,arr=[9]; print(arr[3]),IndexError: list index out of range,Index greater than size,Invalid access attempt,print(arr[0])
+PY265,Python,Dataset,3,IndexError,data=[8]; data.pop(7),IndexError: pop index out of range,Pop invalid index,Element does not exist,data.pop(0)
+PY266,Python,Dataset,3,IndexError,nums=[6]; del nums[4],IndexError: list assignment index out of range,Delete invalid index,Position not available,del nums[0]
+PY267,Python,Dataset,3,IndexError,"arr=[1,3]; arr[7]=5",IndexError: list assignment index out of range,Invalid assignment,Index exceeds list size,arr.append(5)
+PY268,Python,Dataset,3,IndexError,values=[4]; print(values[8]),IndexError: list index out of range,Index outside boundary,Access invalid element,print(values[0])
+PY269,Python,Dataset,3,IndexError,nums=[7]; nums.pop(9),IndexError: pop index out of range,Pop index too large,Element does not exist,nums.pop(0)
+PY270,Python,Dataset,3,IndexError,arr=[2]; del arr[5],IndexError: list assignment index out of range,Invalid delete index,Index not present,del arr[0]
+PY271,Python,Dataset,3,IndexError,data=[1]; print(data[6]),IndexError: list index out of range,Index too large,Access beyond list,print(data[0])
+PY272,Python,Dataset,3,IndexError,"nums=[2,3]; nums[8]=9",IndexError: list assignment index out of range,Assignment beyond range,Invalid position,nums.append(9)
+PY273,Python,Dataset,3,IndexError,arr=[4]; arr.pop(10),IndexError: pop index out of range,Pop index too large,Element does not exist,arr.pop(0)
+PY274,Python,Dataset,3,IndexError,values=[5]; print(values[4]),IndexError: list index out of range,Index greater than length,Access invalid element,print(values[0])
+PY275,Python,Dataset,3,IndexError,nums=[9]; del nums[6],IndexError: list assignment index out of range,Delete invalid index,Index not available,del nums[0]
+PY276,Python,Dataset,3,IndexError,arr=[8]; arr[7]=1,IndexError: list assignment index out of range,Assignment invalid,Index outside list,arr.append(1)
+PY277,Python,Dataset,3,IndexError,data=[3]; print(data[9]),IndexError: list index out of range,Index too large,Access invalid position,print(data[0])
+PY278,Python,Dataset,3,IndexError,nums=[6]; nums.pop(11),IndexError: pop index out of range,Pop invalid index,Element not present,nums.pop(0)
+PY279,Python,Dataset,3,IndexError,arr=[2]; del arr[8],IndexError: list assignment index out of range,Delete invalid index,Index not available,del arr[0]
+PY280,Python,Dataset,3,IndexError,values=[1]; print(values[7]),IndexError: list index out of range,Index beyond size,Invalid access,print(values[0])
+PY281,Python,Dataset,3,IndexError,nums=[4]; nums[5]=3,IndexError: list assignment index out of range,Invalid assignment,Index not present,nums.append(3)
+PY282,Python,Dataset,3,IndexError,arr=[7]; arr.pop(9),IndexError: pop index out of range,Pop invalid index,Element not available,arr.pop(0)
+PY283,Python,Dataset,3,IndexError,data=[5]; del data[3],IndexError: list assignment index out of range,Delete invalid index,Position does not exist,del data[0]
+PY284,Python,Dataset,3,IndexError,nums=[8]; print(nums[6]),IndexError: list index out of range,Index outside range,Access invalid element,print(nums[0])
+PY285,Python,Dataset,3,IndexError,arr=[3]; arr[4]=2,IndexError: list assignment index out of range,Invalid assignment,Index too large,arr.append(2)
+PY286,Python,Dataset,3,IndexError,values=[9]; values.pop(5),IndexError: pop index out of range,Pop invalid index,Element not present,values.pop(0)
+PY287,Python,Dataset,3,IndexError,nums=[6]; del nums[9],IndexError: list assignment index out of range,Delete invalid index,Index beyond range,del nums[0]
+PY288,Python,Dataset,3,IndexError,arr=[2]; print(arr[4]),IndexError: list index out of range,Index exceeds size,Invalid element access,print(arr[0])
+PY289,Python,Dataset,3,IndexError,data=[7]; data[3]=9,IndexError: list assignment index out of range,Assignment beyond list,Position not present,data.append(9)
+PY290,Python,Dataset,3,IndexError,nums=[5]; nums.pop(6),IndexError: pop index out of range,Pop invalid index,Element not available,nums.pop(0)
+PY291,Python,Dataset,3,IndexError,arr=[1]; del arr[7],IndexError: list assignment index out of range,Delete invalid index,Index beyond size,del arr[0]
+PY292,Python,Dataset,3,IndexError,values=[3]; print(values[5]),IndexError: list index out of range,Index outside list,Access invalid element,print(values[0])
+PY293,Python,Dataset,3,IndexError,nums=[4]; nums[8]=2,IndexError: list assignment index out of range,Assignment beyond range,Invalid index,nums.append(2)
+PY294,Python,Dataset,3,IndexError,arr=[6]; arr.pop(4),IndexError: pop index out of range,Pop invalid index,Element does not exist,arr.pop(0)
+PY295,Python,Dataset,3,IndexError,data=[2]; del data[6],IndexError: list assignment index out of range,Delete invalid index,Position not available,del data[0]
+PY296,Python,Dataset,3,IndexError,nums=[1]; print(nums[9]),IndexError: list index out of range,Index too large,Access invalid element,print(nums[0])
+PY297,Python,Dataset,3,IndexError,arr=[8]; arr[5]=4,IndexError: list assignment index out of range,Assignment invalid,Index beyond range,arr.append(4)
+PY298,Python,Dataset,3,IndexError,values=[3]; values.pop(7),IndexError: pop index out of range,Pop invalid index,Element not available,values.pop(0)
+PY299,Python,Dataset,3,IndexError,nums=[5]; del nums[4],IndexError: list assignment index out of range,Delete invalid index,Position not present,del nums[0]
+PY300,Python,Dataset,3,IndexError,arr=[9]; print(arr[6]),IndexError: list index out of range,Index exceeds list size,Invalid element access,print(arr[0])
+PY301,Python,Dataset,4,KeyError,"data={""a"":1,""b"":2}; print(data[""c""])",KeyError: 'c',Accessing non-existent key,Dictionary does not contain the key,"print(data.get(""c"",""Not found""))"
+PY302,Python,Dataset,4,KeyError,"user={""name"":""Sam""}; print(user[""age""])",KeyError: 'age',Missing dictionary key,Key not defined in dictionary,"print(user.get(""age"",""NA""))"
+PY303,Python,Dataset,4,KeyError,"student={""id"":101}; print(student[""name""])",KeyError: 'name',Key does not exist,Attempting to access undefined key,"print(student.get(""name""))"
+PY304,Python,Dataset,4,KeyError,"data={""x"":10}; del data[""y""]",KeyError: 'y',Deleting non-existing key,Key not present in dictionary,"if ""y"" in data: del data[""y""]"
+PY305,Python,Dataset,4,KeyError,"scores={""math"":90}; print(scores[""science""])",KeyError: 'science',Missing key access,Dictionary lacks that key,"print(scores.get(""science""))"
+PY306,Python,Dataset,4,KeyError,"info={""city"":""Mumbai""}; print(info[""country""])",KeyError: 'country',Accessing undefined key,Key not stored in dictionary,"print(info.get(""country"",""Unknown""))"
+PY307,Python,Dataset,4,KeyError,"emp={""id"":1}; print(emp[""salary""])",KeyError: 'salary',Missing key reference,Key not available,"print(emp.get(""salary"",0))"
+PY308,Python,Dataset,4,KeyError,"data={""a"":1}; data.pop(""b"")",KeyError: 'b',Pop missing key,Trying to remove non-existent key,"data.pop(""b"",None)"
+PY309,Python,Dataset,4,KeyError,"details={""name"":""Ana""}; print(details[""email""])",KeyError: 'email',Key not present,Attempting invalid key access,"print(details.get(""email""))"
+PY310,Python,Dataset,4,KeyError,"config={""host"":""localhost""}; print(config[""port""])",KeyError: 'port',Missing configuration key,Accessing key not defined,"print(config.get(""port"",8080))"
+PY311,Python,Dataset,4,KeyError,"d={""a"":1}; print(d[""b""])",KeyError: 'b',Nonexistent key access,Dictionary does not contain key,"print(d.get(""b""))"
+PY312,Python,Dataset,4,KeyError,"settings={""mode"":""dark""}; print(settings[""theme""])",KeyError: 'theme',Key missing,Key not stored,"print(settings.get(""theme""))"
+PY313,Python,Dataset,4,KeyError,"item={""price"":100}; print(item[""discount""])",KeyError: 'discount',Undefined key access,Key not available,"print(item.get(""discount"",0))"
+PY314,Python,Dataset,4,KeyError,"user={""username"":""john""}; print(user[""password""])",KeyError: 'password',Missing credential key,Key not defined,"print(user.get(""password""))"
+PY315,Python,Dataset,4,KeyError,"product={""name"":""Book""}; print(product[""id""])",KeyError: 'id',Missing key,Attempt to access undefined key,"print(product.get(""id""))"
+PY316,Python,Dataset,4,KeyError,"record={""score"":85}; print(record[""grade""])",KeyError: 'grade',Key absent,No such key stored,"print(record.get(""grade""))"
+PY317,Python,Dataset,4,KeyError,"car={""brand"":""Toyota""}; print(car[""model""])",KeyError: 'model',Access missing key,Dictionary missing key,"print(car.get(""model""))"
+PY318,Python,Dataset,4,KeyError,"student={""roll"":10}; student.pop(""name"")",KeyError: 'name',Removing non-existent key,Key not available,"student.pop(""name"",None)"
+PY319,Python,Dataset,4,KeyError,"book={""title"":""AI""}; print(book[""author""])",KeyError: 'author',Missing key,Accessing key not stored,"print(book.get(""author""))"
+PY320,Python,Dataset,4,KeyError,"data={""x"":1}; del data[""z""]",KeyError: 'z',Delete non-existent key,Key absent in dictionary,"if ""z"" in data: del data[""z""]"
+PY321,Python,Dataset,4,KeyError,"profile={""name"":""Ali""}; print(profile[""age""])",KeyError: 'age',Missing key,Attempt invalid key access,"print(profile.get(""age""))"
+PY322,Python,Dataset,4,KeyError,"env={""path"":""/usr""}; print(env[""home""])",KeyError: 'home',Undefined key,Dictionary missing key,"print(env.get(""home""))"
+PY323,Python,Dataset,4,KeyError,"user={""id"":2}; print(user[""role""])",KeyError: 'role',Key not found,Accessing non-existent key,"print(user.get(""role""))"
+PY324,Python,Dataset,4,KeyError,"d={""a"":10}; d.pop(""b"")",KeyError: 'b',Pop missing key,Key absent,"d.pop(""b"",None)"
+PY325,Python,Dataset,4,KeyError,"data={""name"":""Kim""}; print(data[""email""])",KeyError: 'email',Key not defined,Attempt invalid access,"print(data.get(""email""))"
+PY326,Python,Dataset,4,KeyError,"order={""id"":1}; print(order[""status""])",KeyError: 'status',Missing key,Access undefined key,"print(order.get(""status""))"
+PY327,Python,Dataset,4,KeyError,"item={""name"":""Pen""}; print(item[""price""])",KeyError: 'price',Key not present,Dictionary lacks key,"print(item.get(""price""))"
+PY328,Python,Dataset,4,KeyError,"user={""name"":""Leo""}; del user[""age""]",KeyError: 'age',Deleting missing key,Key not in dictionary,"if ""age"" in user: del user[""age""]"
+PY329,Python,Dataset,4,KeyError,"config={""debug"":True}; print(config[""version""])",KeyError: 'version',Missing key,Accessing undefined configuration,"print(config.get(""version""))"
+PY330,Python,Dataset,4,KeyError,"book={""pages"":200}; print(book[""publisher""])",KeyError: 'publisher',Missing dictionary key,Key not available,"print(book.get(""publisher""))"
+PY331,Python,Dataset,4,KeyError,"details={""name"":""Eva""}; print(details[""phone""])",KeyError: 'phone',Undefined key,Key not present,"print(details.get(""phone""))"
+PY332,Python,Dataset,4,KeyError,"data={""a"":1}; print(data[""d""])",KeyError: 'd',Accessing missing key,Key not found,"print(data.get(""d""))"
+PY333,Python,Dataset,4,KeyError,"student={""roll"":5}; print(student[""dept""])",KeyError: 'dept',Missing key,Key absent,"print(student.get(""dept""))"
+PY334,Python,Dataset,4,KeyError,"car={""brand"":""BMW""}; print(car[""year""])",KeyError: 'year',Missing key,Access undefined key,"print(car.get(""year""))"
+PY335,Python,Dataset,4,KeyError,"item={""id"":10}; item.pop(""name"")",KeyError: 'name',Removing absent key,Key does not exist,"item.pop(""name"",None)"
+PY336,Python,Dataset,4,KeyError,"env={""os"":""linux""}; print(env[""version""])",KeyError: 'version',Missing key,Attempt invalid key access,"print(env.get(""version""))"
+PY337,Python,Dataset,4,KeyError,"user={""username"":""sam""}; print(user[""email""])",KeyError: 'email',Key not available,Accessing undefined key,"print(user.get(""email""))"
+PY338,Python,Dataset,4,KeyError,"product={""price"":20}; print(product[""stock""])",KeyError: 'stock',Missing key,Key not stored,"print(product.get(""stock""))"
+PY339,Python,Dataset,4,KeyError,"data={""k"":5}; del data[""x""]",KeyError: 'x',Deleting missing key,Key absent,"if ""x"" in data: del data[""x""]"
+PY340,Python,Dataset,4,KeyError,"book={""title"":""ML""}; print(book[""year""])",KeyError: 'year',Key missing,Access invalid key,"print(book.get(""year""))"
+PY341,Python,Dataset,4,KeyError,"config={""mode"":""prod""}; print(config[""host""])",KeyError: 'host',Missing key,Dictionary lacks key,"print(config.get(""host""))"
+PY342,Python,Dataset,4,KeyError,"student={""name"":""Raj""}; print(student[""roll""])",KeyError: 'roll',Missing key,Access undefined key,"print(student.get(""roll""))"
+PY343,Python,Dataset,4,KeyError,"item={""type"":""A""}; print(item[""category""])",KeyError: 'category',Missing key,Key not available,"print(item.get(""category""))"
+PY344,Python,Dataset,4,KeyError,"data={""x"":1}; data.pop(""y"")",KeyError: 'y',Removing non-existent key,Key not present,"data.pop(""y"",None)"
+PY345,Python,Dataset,4,KeyError,"profile={""name"":""Ana""}; print(profile[""id""])",KeyError: 'id',Missing key,Attempt invalid access,"print(profile.get(""id""))"
+PY346,Python,Dataset,4,KeyError,"user={""name"":""Kim""}; print(user[""city""])",KeyError: 'city',Missing key,Key not defined,"print(user.get(""city""))"
+PY347,Python,Dataset,4,KeyError,"product={""name"":""Table""}; print(product[""weight""])",KeyError: 'weight',Missing key,Access undefined key,"print(product.get(""weight""))"
+PY348,Python,Dataset,4,KeyError,"env={""path"":""/bin""}; print(env[""shell""])",KeyError: 'shell',Missing key,Dictionary lacks key,"print(env.get(""shell""))"
+PY349,Python,Dataset,4,KeyError,"data={""a"":1}; print(data[""z""])",KeyError: 'z',Key not present,Invalid key access,"print(data.get(""z""))"
+PY350,Python,Dataset,4,KeyError,"record={""score"":50}; print(record[""rank""])",KeyError: 'rank',Missing key,Attempt invalid key access,"print(record.get(""rank""))"
+PY351,Python,Dataset,4,KeyError,"data={""a"":1}; print(data[""b""])",KeyError: 'b',Accessing missing key,Key not present in dictionary,"print(data.get(""b""))"
+PY352,Python,Dataset,4,KeyError,"user={""name"":""Tom""}; print(user[""age""])",KeyError: 'age',Missing key,Attempt to access undefined key,"print(user.get(""age""))"
+PY353,Python,Dataset,4,KeyError,"info={""city"":""Delhi""}; print(info[""state""])",KeyError: 'state',Missing key,Key not defined,"print(info.get(""state""))"
+PY354,Python,Dataset,4,KeyError,"data={""x"":10}; del data[""y""]",KeyError: 'y',Deleting absent key,Key does not exist,"if ""y"" in data: del data[""y""]"
+PY355,Python,Dataset,4,KeyError,"marks={""math"":90}; print(marks[""science""])",KeyError: 'science',Accessing undefined key,Key not stored,"print(marks.get(""science""))"
+PY356,Python,Dataset,4,KeyError,"emp={""id"":1}; print(emp[""dept""])",KeyError: 'dept',Missing dictionary key,Attempt invalid access,"print(emp.get(""dept""))"
+PY357,Python,Dataset,4,KeyError,"config={""host"":""localhost""}; print(config[""port""])",KeyError: 'port',Key not available,Configuration key missing,"print(config.get(""port"",8080))"
+PY358,Python,Dataset,4,KeyError,"student={""roll"":5}; print(student[""name""])",KeyError: 'name',Missing key,Dictionary lacks key,"print(student.get(""name""))"
+PY359,Python,Dataset,4,KeyError,"d={""a"":1}; d.pop(""b"")",KeyError: 'b',Removing missing key,Pop called with absent key,"d.pop(""b"",None)"
+PY360,Python,Dataset,4,KeyError,"item={""price"":100}; print(item[""discount""])",KeyError: 'discount',Key absent,Attempt to read non-existing key,"print(item.get(""discount""))"
+PY361,Python,Dataset,4,KeyError,"user={""username"":""john""}; print(user[""password""])",KeyError: 'password',Missing credential key,Key not stored,"print(user.get(""password""))"
+PY362,Python,Dataset,4,KeyError,"book={""title"":""AI""}; print(book[""author""])",KeyError: 'author',Key missing,Attempt invalid access,"print(book.get(""author""))"
+PY363,Python,Dataset,4,KeyError,"car={""brand"":""Toyota""}; print(car[""model""])",KeyError: 'model',Missing key,Dictionary lacks key,"print(car.get(""model""))"
+PY364,Python,Dataset,4,KeyError,"profile={""name"":""Eva""}; print(profile[""phone""])",KeyError: 'phone',Key not present,Access undefined key,"print(profile.get(""phone""))"
+PY365,Python,Dataset,4,KeyError,"data={""x"":1}; print(data[""z""])",KeyError: 'z',Missing key,Key not found,"print(data.get(""z""))"
+PY366,Python,Dataset,4,KeyError,"student={""roll"":3}; student.pop(""name"")",KeyError: 'name',Removing absent key,Key not available,"student.pop(""name"",None)"
+PY367,Python,Dataset,4,KeyError,"env={""path"":""/usr""}; print(env[""home""])",KeyError: 'home',Missing key,Attempt invalid key access,"print(env.get(""home""))"
+PY368,Python,Dataset,4,KeyError,"order={""id"":10}; print(order[""status""])",KeyError: 'status',Missing key,Key not stored,"print(order.get(""status""))"
+PY369,Python,Dataset,4,KeyError,"data={""a"":5}; del data[""b""]",KeyError: 'b',Delete missing key,Key absent in dictionary,"if ""b"" in data: del data[""b""]"
+PY370,Python,Dataset,4,KeyError,"item={""name"":""Pen""}; print(item[""price""])",KeyError: 'price',Key not present,Accessing undefined key,"print(item.get(""price""))"
+PY371,Python,Dataset,4,KeyError,"config={""mode"":""dark""}; print(config[""theme""])",KeyError: 'theme',Missing key,Configuration key absent,"print(config.get(""theme""))"
+PY372,Python,Dataset,4,KeyError,"user={""id"":2}; print(user[""role""])",KeyError: 'role',Missing key,Dictionary lacks role key,"print(user.get(""role""))"
+PY373,Python,Dataset,4,KeyError,"product={""name"":""Book""}; print(product[""id""])",KeyError: 'id',Missing key,Attempt invalid access,"print(product.get(""id""))"
+PY374,Python,Dataset,4,KeyError,"details={""name"":""Ana""}; print(details[""email""])",KeyError: 'email',Missing key,Key not defined,"print(details.get(""email""))"
+PY375,Python,Dataset,4,KeyError,"env={""os"":""linux""}; print(env[""version""])",KeyError: 'version',Missing key,Key absent,"print(env.get(""version""))"
+PY376,Python,Dataset,4,KeyError,"book={""pages"":200}; print(book[""publisher""])",KeyError: 'publisher',Missing key,Attempt invalid access,"print(book.get(""publisher""))"
+PY377,Python,Dataset,4,KeyError,"record={""score"":80}; print(record[""grade""])",KeyError: 'grade',Missing key,Key not present,"print(record.get(""grade""))"
+PY378,Python,Dataset,4,KeyError,"car={""brand"":""BMW""}; print(car[""year""])",KeyError: 'year',Missing key,Dictionary lacks year key,"print(car.get(""year""))"
+PY379,Python,Dataset,4,KeyError,"data={""k"":5}; print(data[""x""])",KeyError: 'x',Missing key,Attempt invalid access,"print(data.get(""x""))"
+PY380,Python,Dataset,4,KeyError,"profile={""name"":""Ali""}; print(profile[""id""])",KeyError: 'id',Missing key,Key not defined,"print(profile.get(""id""))"
+PY381,Python,Dataset,4,KeyError,"student={""roll"":1}; print(student[""dept""])",KeyError: 'dept',Missing key,Key absent,"print(student.get(""dept""))"
+PY382,Python,Dataset,4,KeyError,"item={""type"":""A""}; print(item[""category""])",KeyError: 'category',Missing key,Attempt invalid access,"print(item.get(""category""))"
+PY383,Python,Dataset,4,KeyError,"user={""name"":""Kim""}; print(user[""city""])",KeyError: 'city',Missing key,Dictionary lacks city key,"print(user.get(""city""))"
+PY384,Python,Dataset,4,KeyError,"product={""price"":20}; print(product[""stock""])",KeyError: 'stock',Missing key,Attempt invalid key access,"print(product.get(""stock""))"
+PY385,Python,Dataset,4,KeyError,"data={""a"":1}; print(data[""d""])",KeyError: 'd',Missing key,Access undefined key,"print(data.get(""d""))"
+PY386,Python,Dataset,4,KeyError,"book={""title"":""ML""}; print(book[""year""])",KeyError: 'year',Missing key,Attempt invalid access,"print(book.get(""year""))"
+PY387,Python,Dataset,4,KeyError,"config={""debug"":True}; print(config[""version""])",KeyError: 'version',Missing key,Configuration key absent,"print(config.get(""version""))"
+PY388,Python,Dataset,4,KeyError,"user={""username"":""sam""}; print(user[""email""])",KeyError: 'email',Missing key,Key not present,"print(user.get(""email""))"
+PY389,Python,Dataset,4,KeyError,"product={""name"":""Table""}; print(product[""weight""])",KeyError: 'weight',Missing key,Attempt invalid access,"print(product.get(""weight""))"
+PY390,Python,Dataset,4,KeyError,"env={""path"":""/bin""}; print(env[""shell""])",KeyError: 'shell',Missing key,Key absent,"print(env.get(""shell""))"
+PY391,Python,Dataset,4,KeyError,"data={""x"":1}; del data[""z""]",KeyError: 'z',Delete missing key,Key not available,"if ""z"" in data: del data[""z""]"
+PY392,Python,Dataset,4,KeyError,"item={""name"":""Cup""}; print(item[""color""])",KeyError: 'color',Missing key,Dictionary lacks key,"print(item.get(""color""))"
+PY393,Python,Dataset,4,KeyError,"student={""name"":""Raj""}; print(student[""roll""])",KeyError: 'roll',Missing key,Attempt invalid access,"print(student.get(""roll""))"
+PY394,Python,Dataset,4,KeyError,"data={""a"":1}; data.pop(""c"")",KeyError: 'c',Removing missing key,Key absent,"data.pop(""c"",None)"
+PY395,Python,Dataset,4,KeyError,"car={""brand"":""Audi""}; print(car[""model""])",KeyError: 'model',Missing key,Key not stored,"print(car.get(""model""))"
+PY396,Python,Dataset,4,KeyError,"book={""title"":""DS""}; print(book[""price""])",KeyError: 'price',Missing key,Attempt invalid access,"print(book.get(""price""))"
+PY397,Python,Dataset,4,KeyError,"config={""env"":""prod""}; print(config[""host""])",KeyError: 'host',Missing key,Configuration key absent,"print(config.get(""host""))"
+PY398,Python,Dataset,4,KeyError,"data={""k"":10}; print(data[""m""])",KeyError: 'm',Missing key,Key not present,"print(data.get(""m""))"
+PY399,Python,Dataset,4,KeyError,"record={""score"":50}; print(record[""rank""])",KeyError: 'rank',Missing key,Attempt invalid access,"print(record.get(""rank""))"
+PY400,Python,Dataset,4,KeyError,"user={""name"":""Leo""}; del user[""age""]",KeyError: 'age',Deleting missing key,Key not present,"if ""age"" in user: del user[""age""]"
+PY401,Python,Dataset,5,ZeroDivisionError,a=10; b=0; print(a/b),ZeroDivisionError: division by zero,Dividing by zero,Python cannot divide numbers by zero,if b!=0: print(a/b)
+PY402,Python,Dataset,5,ZeroDivisionError,print(5/0),ZeroDivisionError: division by zero,Direct division by zero,Zero denominator not allowed,"print(""Invalid division"")"
+PY403,Python,Dataset,5,ZeroDivisionError,x=20; y=0; z=x/y,ZeroDivisionError: division by zero,Denominator is zero,Division undefined mathematically,if y!=0: z=x/y
+PY404,Python,Dataset,5,ZeroDivisionError,result=100//0,ZeroDivisionError: integer division or modulo by zero,Floor division by zero,Integer division by zero invalid,if 0!=0: result=100//0
+PY405,Python,Dataset,5,ZeroDivisionError,a=8; b=0; print(a//b),ZeroDivisionError: integer division or modulo by zero,Floor division by zero,Denominator cannot be zero,if b!=0: print(a//b)
+PY406,Python,Dataset,5,ZeroDivisionError,num=10; den=0; print(num%den),ZeroDivisionError: integer modulo by zero,Modulo by zero,Modulo operation invalid with zero,if den!=0: print(num%den)
+PY407,Python,Dataset,5,ZeroDivisionError,print(50/(5-5)),ZeroDivisionError: division by zero,Expression results in zero,Denominator becomes zero,if (5-5)!=0: print(50/(5-5))
+PY408,Python,Dataset,5,ZeroDivisionError,a=15; b=3-3; print(a/b),ZeroDivisionError: division by zero,Computed denominator zero,Resulting value becomes zero,if b!=0: print(a/b)
+PY409,Python,Dataset,5,ZeroDivisionError,x=9; y=0; print(x%y),ZeroDivisionError: integer modulo by zero,Modulo with zero,Operation invalid,if y!=0: print(x%y)
+PY410,Python,Dataset,5,ZeroDivisionError,print(100//(10-10)),ZeroDivisionError: integer division or modulo by zero,Expression becomes zero,Division invalid,if (10-10)!=0: print(100//(10-10))
+PY411,Python,Dataset,5,ZeroDivisionError,value=12; d=0; value/=d,ZeroDivisionError: division by zero,Augmented division with zero,Cannot divide by zero,if d!=0: value/=d
+PY412,Python,Dataset,5,ZeroDivisionError,print((3+5)/(4-4)),ZeroDivisionError: division by zero,Expression results zero,Invalid denominator,if (4-4)!=0: print((3+5)/(4-4))
+PY413,Python,Dataset,5,ZeroDivisionError,a=9; b=0; c=a%b,ZeroDivisionError: integer modulo by zero,Modulo zero,Undefined modulo,if b!=0: c=a%b
+PY414,Python,Dataset,5,ZeroDivisionError,print(10/(2-2)),ZeroDivisionError: division by zero,Denominator becomes zero,Division undefined,if (2-2)!=0: print(10/(2-2))
+PY415,Python,Dataset,5,ZeroDivisionError,num=45; den=0; result=num/den,ZeroDivisionError: division by zero,Zero denominator,Invalid division,if den!=0: result=num/den
+PY416,Python,Dataset,5,ZeroDivisionError,print(9//0),ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid operation,"print(""Division not allowed"")"
+PY417,Python,Dataset,5,ZeroDivisionError,print(10%(3-3)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Modulo undefined,if (3-3)!=0: print(10%(3-3))
+PY418,Python,Dataset,5,ZeroDivisionError,a=7; b=0; print(a%b),ZeroDivisionError: integer modulo by zero,Modulo zero,Operation invalid,if b!=0: print(a%b)
+PY419,Python,Dataset,5,ZeroDivisionError,print((8*2)/(4-4)),ZeroDivisionError: division by zero,Denominator expression zero,Division invalid,if (4-4)!=0: print((8*2)/(4-4))
+PY420,Python,Dataset,5,ZeroDivisionError,x=12; y=0; z=x//y,ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid denominator,if y!=0: z=x//y
+PY421,Python,Dataset,5,ZeroDivisionError,print(60/(3-3)),ZeroDivisionError: division by zero,Expression gives zero,Denominator invalid,if (3-3)!=0: print(60/(3-3))
+PY422,Python,Dataset,5,ZeroDivisionError,a=11; b=0; print(a//b),ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid denominator,if b!=0: print(a//b)
+PY423,Python,Dataset,5,ZeroDivisionError,print(25%(5-5)),ZeroDivisionError: integer modulo by zero,Expression becomes zero,Modulo undefined,if (5-5)!=0: print(25%(5-5))
+PY424,Python,Dataset,5,ZeroDivisionError,value=100; div=0; value=value/div,ZeroDivisionError: division by zero,Zero denominator,Division undefined,if div!=0: value=value/div
+PY425,Python,Dataset,5,ZeroDivisionError,print((4+6)/(2-2)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (2-2)!=0: print((4+6)/(2-2))
+PY426,Python,Dataset,5,ZeroDivisionError,print(15%(3-3)),ZeroDivisionError: integer modulo by zero,Modulo zero,Invalid operation,if (3-3)!=0: print(15%(3-3))
+PY427,Python,Dataset,5,ZeroDivisionError,a=30; b=0; print(a/b),ZeroDivisionError: division by zero,Denominator zero,Division not allowed,if b!=0: print(a/b)
+PY428,Python,Dataset,5,ZeroDivisionError,print(40//(8-8)),ZeroDivisionError: integer division or modulo by zero,Expression equals zero,Floor division invalid,if (8-8)!=0: print(40//(8-8))
+PY429,Python,Dataset,5,ZeroDivisionError,print(14%(7-7)),ZeroDivisionError: integer modulo by zero,Modulo denominator zero,Operation invalid,if (7-7)!=0: print(14%(7-7))
+PY430,Python,Dataset,5,ZeroDivisionError,x=100; y=0; print(x/y),ZeroDivisionError: division by zero,Zero denominator,Division undefined,if y!=0: print(x/y)
+PY431,Python,Dataset,5,ZeroDivisionError,print((5*5)/(10-10)),ZeroDivisionError: division by zero,Expression equals zero,Denominator invalid,if (10-10)!=0: print((5*5)/(10-10))
+PY432,Python,Dataset,5,ZeroDivisionError,a=20; b=0; c=a//b,ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid denominator,if b!=0: c=a//b
+PY433,Python,Dataset,5,ZeroDivisionError,print(10%(2-2)),ZeroDivisionError: integer modulo by zero,Expression becomes zero,Modulo undefined,if (2-2)!=0: print(10%(2-2))
+PY434,Python,Dataset,5,ZeroDivisionError,value=9; d=0; value=value/d,ZeroDivisionError: division by zero,Zero denominator,Invalid division,if d!=0: value=value/d
+PY435,Python,Dataset,5,ZeroDivisionError,print((6+4)/(5-5)),ZeroDivisionError: division by zero,Expression zero,Denominator invalid,if (5-5)!=0: print((6+4)/(5-5))
+PY436,Python,Dataset,5,ZeroDivisionError,print(18%(6-6)),ZeroDivisionError: integer modulo by zero,Modulo zero,Operation invalid,if (6-6)!=0: print(18%(6-6))
+PY437,Python,Dataset,5,ZeroDivisionError,a=50; b=0; print(a//b),ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid operation,if b!=0: print(a//b)
+PY438,Python,Dataset,5,ZeroDivisionError,print((7*3)/(9-9)),ZeroDivisionError: division by zero,Expression equals zero,Denominator invalid,if (9-9)!=0: print((7*3)/(9-9))
+PY439,Python,Dataset,5,ZeroDivisionError,print(21%(7-7)),ZeroDivisionError: integer modulo by zero,Modulo zero,Invalid operation,if (7-7)!=0: print(21%(7-7))
+PY440,Python,Dataset,5,ZeroDivisionError,x=60; y=0; print(x/y),ZeroDivisionError: division by zero,Denominator zero,Division invalid,if y!=0: print(x/y)
+PY441,Python,Dataset,5,ZeroDivisionError,print((10+5)/(3-3)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (3-3)!=0: print((10+5)/(3-3))
+PY442,Python,Dataset,5,ZeroDivisionError,print(32%(8-8)),ZeroDivisionError: integer modulo by zero,Modulo zero,Undefined operation,if (8-8)!=0: print(32%(8-8))
+PY443,Python,Dataset,5,ZeroDivisionError,a=18; b=0; print(a/b),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if b!=0: print(a/b)
+PY444,Python,Dataset,5,ZeroDivisionError,print(81//(9-9)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (9-9)!=0: print(81//(9-9))
+PY445,Python,Dataset,5,ZeroDivisionError,print(9%(3-3)),ZeroDivisionError: integer modulo by zero,Modulo denominator zero,Invalid operation,if (3-3)!=0: print(9%(3-3))
+PY446,Python,Dataset,5,ZeroDivisionError,a=14; b=0; c=a/b,ZeroDivisionError: division by zero,Zero denominator,Division undefined,if b!=0: c=a/b
+PY447,Python,Dataset,5,ZeroDivisionError,print((12+6)/(9-9)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (9-9)!=0: print((12+6)/(9-9))
+PY448,Python,Dataset,5,ZeroDivisionError,print(24%(6-6)),ZeroDivisionError: integer modulo by zero,Modulo zero,Operation invalid,if (6-6)!=0: print(24%(6-6))
+PY449,Python,Dataset,5,ZeroDivisionError,a=100; b=0; print(a//b),ZeroDivisionError: integer division or modulo by zero,Floor division zero,Invalid denominator,if b!=0: print(a//b)
+PY450,Python,Dataset,5,ZeroDivisionError,print((15*2)/(10-10)),ZeroDivisionError: division by zero,Expression equals zero,Denominator invalid,if (10-10)!=0: print((15*2)/(10-10))
+PY451,Python,Dataset,5,ZeroDivisionError,a=5; b=0; print(a/b),ZeroDivisionError: division by zero,Denominator is zero,Division by zero is mathematically undefined,if b!=0: print(a/b)
+PY452,Python,Dataset,5,ZeroDivisionError,print(25/0),ZeroDivisionError: division by zero,Direct zero denominator,Python cannot divide by zero,"print(""Division not allowed"")"
+PY453,Python,Dataset,5,ZeroDivisionError,x=10; y=0; result=x/y,ZeroDivisionError: division by zero,Variable used as zero divisor,Division invalid when denominator zero,if y!=0: result=x/y
+PY454,Python,Dataset,5,ZeroDivisionError,print(10%(5-5)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Modulo by zero invalid,if (5-5)!=0: print(10%(5-5))
+PY455,Python,Dataset,5,ZeroDivisionError,print(12//0),ZeroDivisionError: integer division or modulo by zero,Floor division by zero,Integer division with zero invalid,"print(""Invalid division"")"
+PY456,Python,Dataset,5,ZeroDivisionError,a=20; b=0; print(a%b),ZeroDivisionError: integer modulo by zero,Modulo denominator zero,Modulo operation undefined,if b!=0: print(a%b)
+PY457,Python,Dataset,5,ZeroDivisionError,print((10+5)/(3-3)),ZeroDivisionError: division by zero,Expression results zero,Denominator becomes zero,if (3-3)!=0: print((10+5)/(3-3))
+PY458,Python,Dataset,5,ZeroDivisionError,num=50; den=0; print(num/den),ZeroDivisionError: division by zero,Zero denominator variable,Division undefined,if den!=0: print(num/den)
+PY459,Python,Dataset,5,ZeroDivisionError,print(18%(9-9)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Modulo invalid,if (9-9)!=0: print(18%(9-9))
+PY460,Python,Dataset,5,ZeroDivisionError,print(45//(9-9)),ZeroDivisionError: integer division or modulo by zero,Expression equals zero,Floor division invalid,if (9-9)!=0: print(45//(9-9))
+PY461,Python,Dataset,5,ZeroDivisionError,a=100; b=0; c=a/b,ZeroDivisionError: division by zero,Variable divisor zero,Division not allowed,if b!=0: c=a/b
+PY462,Python,Dataset,5,ZeroDivisionError,print(16/(4-4)),ZeroDivisionError: division by zero,Expression becomes zero,Invalid denominator,if (4-4)!=0: print(16/(4-4))
+PY463,Python,Dataset,5,ZeroDivisionError,print(30%(6-6)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Modulo undefined,if (6-6)!=0: print(30%(6-6))
+PY464,Python,Dataset,5,ZeroDivisionError,value=12; d=0; value=value/d,ZeroDivisionError: division by zero,Zero divisor,Division operation invalid,if d!=0: value=value/d
+PY465,Python,Dataset,5,ZeroDivisionError,print((8*5)/(10-10)),ZeroDivisionError: division by zero,Expression equals zero,Denominator invalid,if (10-10)!=0: print((8*5)/(10-10))
+PY466,Python,Dataset,5,ZeroDivisionError,print(21%(7-7)),ZeroDivisionError: integer modulo by zero,Modulo denominator zero,Invalid modulo operation,if (7-7)!=0: print(21%(7-7))
+PY467,Python,Dataset,5,ZeroDivisionError,print(60//0),ZeroDivisionError: integer division or modulo by zero,Floor division by zero,Operation invalid,"print(""Division error"")"
+PY468,Python,Dataset,5,ZeroDivisionError,x=90; y=0; print(x/y),ZeroDivisionError: division by zero,Zero denominator,Division undefined,if y!=0: print(x/y)
+PY469,Python,Dataset,5,ZeroDivisionError,print((7+3)/(5-5)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (5-5)!=0: print((7+3)/(5-5))
+PY470,Python,Dataset,5,ZeroDivisionError,print(40%(8-8)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Modulo undefined,if (8-8)!=0: print(40%(8-8))
+PY471,Python,Dataset,5,ZeroDivisionError,a=13; b=0; print(a/b),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if b!=0: print(a/b)
+PY472,Python,Dataset,5,ZeroDivisionError,print(72//(9-9)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (9-9)!=0: print(72//(9-9))
+PY473,Python,Dataset,5,ZeroDivisionError,print(28%(7-7)),ZeroDivisionError: integer modulo by zero,Expression zero,Invalid modulo,if (7-7)!=0: print(28%(7-7))
+PY474,Python,Dataset,5,ZeroDivisionError,a=44; b=0; print(a//b),ZeroDivisionError: integer division or modulo by zero,Zero denominator,Invalid floor division,if b!=0: print(a//b)
+PY475,Python,Dataset,5,ZeroDivisionError,print((9*3)/(6-6)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (6-6)!=0: print((9*3)/(6-6))
+PY476,Python,Dataset,5,ZeroDivisionError,print(15%(5-5)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo undefined,if (5-5)!=0: print(15%(5-5))
+PY477,Python,Dataset,5,ZeroDivisionError,x=70; y=0; z=x/y,ZeroDivisionError: division by zero,Zero denominator variable,Division undefined,if y!=0: z=x/y
+PY478,Python,Dataset,5,ZeroDivisionError,print((6+4)/(2-2)),ZeroDivisionError: division by zero,Expression equals zero,Denominator invalid,if (2-2)!=0: print((6+4)/(2-2))
+PY479,Python,Dataset,5,ZeroDivisionError,print(27%(9-9)),ZeroDivisionError: integer modulo by zero,Expression equals zero,Invalid modulo,if (9-9)!=0: print(27%(9-9))
+PY480,Python,Dataset,5,ZeroDivisionError,print(100//(5-5)),ZeroDivisionError: integer division or modulo by zero,Expression equals zero,Floor division invalid,if (5-5)!=0: print(100//(5-5))
+PY481,Python,Dataset,5,ZeroDivisionError,a=22; b=0; print(a/b),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if b!=0: print(a/b)
+PY482,Python,Dataset,5,ZeroDivisionError,print(36%(6-6)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo undefined,if (6-6)!=0: print(36%(6-6))
+PY483,Python,Dataset,5,ZeroDivisionError,print(84//(7-7)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (7-7)!=0: print(84//(7-7))
+PY484,Python,Dataset,5,ZeroDivisionError,num=99; den=0; print(num/den),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if den!=0: print(num/den)
+PY485,Python,Dataset,5,ZeroDivisionError,print((11+9)/(10-10)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (10-10)!=0: print((11+9)/(10-10))
+PY486,Python,Dataset,5,ZeroDivisionError,print(18%(3-3)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo invalid,if (3-3)!=0: print(18%(3-3))
+PY487,Python,Dataset,5,ZeroDivisionError,print(64//(8-8)),ZeroDivisionError: integer division or modulo by zero,Expression equals zero,Floor division invalid,if (8-8)!=0: print(64//(8-8))
+PY488,Python,Dataset,5,ZeroDivisionError,a=55; b=0; print(a/b),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if b!=0: print(a/b)
+PY489,Python,Dataset,5,ZeroDivisionError,print((14+6)/(5-5)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (5-5)!=0: print((14+6)/(5-5))
+PY490,Python,Dataset,5,ZeroDivisionError,print(21%(7-7)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo undefined,if (7-7)!=0: print(21%(7-7))
+PY491,Python,Dataset,5,ZeroDivisionError,print(81//(9-9)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (9-9)!=0: print(81//(9-9))
+PY492,Python,Dataset,5,ZeroDivisionError,x=88; y=0; print(x/y),ZeroDivisionError: division by zero,Zero denominator,Division invalid,if y!=0: print(x/y)
+PY493,Python,Dataset,5,ZeroDivisionError,print((3+7)/(4-4)),ZeroDivisionError: division by zero,Expression zero,Invalid denominator,if (4-4)!=0: print((3+7)/(4-4))
+PY494,Python,Dataset,5,ZeroDivisionError,print(10%(2-2)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo invalid,if (2-2)!=0: print(10%(2-2))
+PY495,Python,Dataset,5,ZeroDivisionError,print(20//(5-5)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (5-5)!=0: print(20//(5-5))
+PY496,Python,Dataset,5,ZeroDivisionError,a=70; b=0; c=a/b,ZeroDivisionError: division by zero,Zero denominator,Division undefined,if b!=0: c=a/b
+PY497,Python,Dataset,5,ZeroDivisionError,print((8+12)/(6-6)),ZeroDivisionError: division by zero,Expression equals zero,Invalid denominator,if (6-6)!=0: print((8+12)/(6-6))
+PY498,Python,Dataset,5,ZeroDivisionError,print(12%(3-3)),ZeroDivisionError: integer modulo by zero,Expression zero,Modulo undefined,if (3-3)!=0: print(12%(3-3))
+PY499,Python,Dataset,5,ZeroDivisionError,print(50//(10-10)),ZeroDivisionError: integer division or modulo by zero,Expression zero,Floor division invalid,if (10-10)!=0: print(50//(10-10))
+PY500,Python,Dataset,5,ZeroDivisionError,a=100; b=0; print(a/b),ZeroDivisionError: division by zero,Zero denominator,Division undefined,if b!=0: print(a/b)

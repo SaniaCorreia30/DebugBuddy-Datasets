@@ -1,0 +1,501 @@
+error_id,language,source,category_id,category_name,buggy_code,error_message,why_this_category_occurs,explanation,fixed_code
+CPP001,C++,Dataset,1,Undeclared Identifier,cout << x;,error: 'x' was not declared in this scope,Variable used without declaration,The variable x is used before it has been declared in the program. The compiler cannot determine its type or memory location.,int x = 10; cout << x;
+CPP002,C++,Dataset,1,Undeclared Identifier,int main(){ cout << value; },error: 'value' was not declared in this scope,Variable not defined before use,The identifier value is referenced but no declaration exists in the current scope.,int main(){ int value = 5; cout << value; }
+CPP003,C++,Dataset,1,Undeclared Identifier,total = a + b;,error: 'total' was not declared in this scope,Variable assignment without declaration,total is assigned a value before it is declared with a type.,int total; total = a + b;
+CPP004,C++,Dataset,1,Undeclared Identifier,cout << number;,error: 'number' was not declared in this scope,Variable referenced before initialization,The variable number does not exist in the program when it is used.,int number = 0; cout << number;
+CPP005,C++,Dataset,1,Undeclared Identifier,result = 10 + 5;,error: 'result' was not declared in this scope,Identifier not declared,The compiler cannot find any variable named result.,int result = 10 + 5;
+CPP006,C++,Dataset,1,Undeclared Identifier,cout << marks;,error: 'marks' was not declared in this scope,Missing variable declaration,The program attempts to print a variable that was never declared.,int marks = 90; cout << marks;
+CPP007,C++,Dataset,1,Undeclared Identifier,sum = a + b;,error: 'sum' was not declared in this scope,Variable missing,sum is used before defining it with a data type.,int sum = a + b;
+CPP008,C++,Dataset,1,Undeclared Identifier,cout << age;,error: 'age' was not declared in this scope,Undeclared variable,The variable age is referenced without being defined first.,int age = 20; cout << age;
+CPP009,C++,Dataset,1,Undeclared Identifier,cout << salary;,error: 'salary' was not declared in this scope,Identifier missing,The variable salary was never declared in the code.,int salary = 50000; cout << salary;
+CPP010,C++,Dataset,1,Undeclared Identifier,cout << score;,error: 'score' was not declared in this scope,Variable referenced before declaration,The program attempts to access score but it has not been defined.,int score = 100; cout << score;
+CPP011,C++,Dataset,1,Undeclared Identifier,cout << price;,error: 'price' was not declared in this scope,Variable used before declaration,The variable price is referenced but it has not been declared anywhere in the program.,int price = 50; cout << price;
+CPP012,C++,Dataset,1,Undeclared Identifier,cout << temperature;,error: 'temperature' was not declared in this scope,Identifier missing,The program tries to print a variable named temperature that has not been defined.,int temperature = 25; cout << temperature;
+CPP013,C++,Dataset,1,Undeclared Identifier,cout << distance;,error: 'distance' was not declared in this scope,Variable not defined,The variable distance does not exist in the current scope when the compiler encounters it.,int distance = 100; cout << distance;
+CPP014,C++,Dataset,1,Undeclared Identifier,cout << height;,error: 'height' was not declared in this scope,Variable referenced before declaration,The identifier height is used without defining its type first.,int height = 170; cout << height;
+CPP015,C++,Dataset,1,Undeclared Identifier,cout << width;,error: 'width' was not declared in this scope,Variable not initialized,The compiler cannot find a variable named width because it was never declared.,int width = 20; cout << width;
+CPP016,C++,Dataset,1,Undeclared Identifier,cout << length;,error: 'length' was not declared in this scope,Missing variable declaration,The variable length is used without declaring it earlier in the code.,int length = 30; cout << length;
+CPP017,C++,Dataset,1,Undeclared Identifier,cout << volume;,error: 'volume' was not declared in this scope,Variable does not exist,The identifier volume has not been introduced or defined before use.,int volume = 200; cout << volume;
+CPP018,C++,Dataset,1,Undeclared Identifier,cout << speed;,error: 'speed' was not declared in this scope,Variable missing,The program tries to access speed but no declaration for it exists.,int speed = 60; cout << speed;
+CPP019,C++,Dataset,1,Undeclared Identifier,cout << weight;,error: 'weight' was not declared in this scope,Undeclared variable,The identifier weight is referenced before it is defined.,int weight = 70; cout << weight;
+CPP020,C++,Dataset,1,Undeclared Identifier,cout << balance;,error: 'balance' was not declared in this scope,Variable used without definition,The variable balance has not been declared or assigned any type before use.,int balance = 1000; cout << balance;
+CPP021,C++,Dataset,1,Undeclared Identifier,cout << count;,error: 'count' was not declared in this scope,Variable used before declaration,The variable count is referenced before it has been declared in the program.,int count = 0; cout << count;
+CPP022,C++,Dataset,1,Undeclared Identifier,cout << totalMarks;,error: 'totalMarks' was not declared in this scope,Missing variable definition,The program attempts to print totalMarks but it has not been declared.,int totalMarks = 450; cout << totalMarks;
+CPP023,C++,Dataset,1,Undeclared Identifier,cout << grade;,error: 'grade' was not declared in this scope,Undeclared identifier,The variable grade is used without declaring its data type.,char grade = 'A'; cout << grade;
+CPP024,C++,Dataset,1,Undeclared Identifier,cout << city;,error: 'city' was not declared in this scope,Variable missing,The identifier city has not been defined anywhere in the program.,"string city = ""Mumbai""; cout << city;"
+CPP025,C++,Dataset,1,Undeclared Identifier,cout << country;,error: 'country' was not declared in this scope,Variable referenced before declaration,The compiler cannot locate a variable named country.,"string country = ""India""; cout << country;"
+CPP026,C++,Dataset,1,Undeclared Identifier,cout << subject;,error: 'subject' was not declared in this scope,Identifier not declared,The variable subject is used before defining it in the code.,"string subject = ""Math""; cout << subject;"
+CPP027,C++,Dataset,1,Undeclared Identifier,cout << studentID;,error: 'studentID' was not declared in this scope,Variable used without declaration,The program references studentID but it has not been declared.,int studentID = 101; cout << studentID;
+CPP028,C++,Dataset,1,Undeclared Identifier,cout << phone;,error: 'phone' was not declared in this scope,Missing variable declaration,The identifier phone has not been defined before usage.,long phone = 9876543210; cout << phone;
+CPP029,C++,Dataset,1,Undeclared Identifier,cout << email;,error: 'email' was not declared in this scope,Variable not initialized,The program tries to print email but it does not exist yet.,"string email = ""user@mail.com""; cout << email;"
+CPP030,C++,Dataset,1,Undeclared Identifier,cout << department;,error: 'department' was not declared in this scope,Variable missing,The compiler cannot resolve the identifier department because it was never declared.,"string department = ""IT""; cout << department;"
+CPP031,C++,Dataset,1,Undeclared Identifier,cout << username;,error: 'username' was not declared in this scope,Variable used before declaration,The identifier username is used without declaring it earlier in the program.,"string username = ""admin""; cout << username;"
+CPP032,C++,Dataset,1,Undeclared Identifier,cout << password;,error: 'password' was not declared in this scope,Missing variable definition,The program attempts to access password but it was never declared.,"string password = ""1234""; cout << password;"
+CPP033,C++,Dataset,1,Undeclared Identifier,cout << level;,error: 'level' was not declared in this scope,Identifier not declared,The variable level does not exist in the program before being used.,int level = 1; cout << level;
+CPP034,C++,Dataset,1,Undeclared Identifier,cout << scoreValue;,error: 'scoreValue' was not declared in this scope,Variable referenced before declaration,The identifier scoreValue is used before defining its type.,int scoreValue = 80; cout << scoreValue;
+CPP035,C++,Dataset,1,Undeclared Identifier,cout << discount;,error: 'discount' was not declared in this scope,Variable missing,The compiler cannot find any declaration for the variable discount.,int discount = 5; cout << discount;
+CPP036,C++,Dataset,1,Undeclared Identifier,cout << tax;,error: 'tax' was not declared in this scope,Undeclared variable,The program references tax without declaring it first.,int tax = 18; cout << tax;
+CPP037,C++,Dataset,1,Undeclared Identifier,cout << amount;,error: 'amount' was not declared in this scope,Variable used without declaration,The variable amount has not been defined before use.,int amount = 500; cout << amount;
+CPP038,C++,Dataset,1,Undeclared Identifier,cout << interest;,error: 'interest' was not declared in this scope,Missing identifier declaration,The program tries to print interest but no such variable exists yet.,int interest = 10; cout << interest;
+CPP039,C++,Dataset,1,Undeclared Identifier,cout << bonus;,error: 'bonus' was not declared in this scope,Variable referenced before definition,The identifier bonus is used without declaring it with a data type.,int bonus = 200; cout << bonus;
+CPP040,C++,Dataset,1,Undeclared Identifier,cout << profit;,error: 'profit' was not declared in this scope,Variable not defined,The compiler cannot resolve profit because it was never declared.,int profit = 300; cout << profit;
+CPP041,C++,Dataset,1,Undeclared Identifier,cout << product;,error: 'product' was not declared in this scope,Variable used before declaration,The identifier product is referenced without defining it earlier in the program.,int product = 5; cout << product;
+CPP042,C++,Dataset,1,Undeclared Identifier,cout << quantity;,error: 'quantity' was not declared in this scope,Missing variable declaration,The variable quantity does not exist in the program before being used.,int quantity = 10; cout << quantity;
+CPP043,C++,Dataset,1,Undeclared Identifier,cout << customer;,error: 'customer' was not declared in this scope,Identifier not defined,The compiler cannot find a variable named customer.,"string customer = ""Alex""; cout << customer;"
+CPP044,C++,Dataset,1,Undeclared Identifier,cout << employee;,error: 'employee' was not declared in this scope,Variable referenced before declaration,The variable employee is used without declaring its data type.,"string employee = ""John""; cout << employee;"
+CPP045,C++,Dataset,1,Undeclared Identifier,cout << manager;,error: 'manager' was not declared in this scope,Undeclared identifier,The program attempts to access manager but it was never defined.,"string manager = ""Sara""; cout << manager;"
+CPP046,C++,Dataset,1,Undeclared Identifier,cout << address;,error: 'address' was not declared in this scope,Variable missing,The identifier address has not been declared before use.,"string address = ""Street 1""; cout << address;"
+CPP047,C++,Dataset,1,Undeclared Identifier,cout << cityName;,error: 'cityName' was not declared in this scope,Variable used without definition,The compiler cannot locate any variable called cityName.,"string cityName = ""Delhi""; cout << cityName;"
+CPP048,C++,Dataset,1,Undeclared Identifier,cout << countryName;,error: 'countryName' was not declared in this scope,Variable referenced before definition,The identifier countryName is used before declaring it.,"string countryName = ""India""; cout << countryName;"
+CPP049,C++,Dataset,1,Undeclared Identifier,cout << state;,error: 'state' was not declared in this scope,Variable not declared,The variable state is used without being defined.,"string state = ""Maharashtra""; cout << state;"
+CPP050,C++,Dataset,1,Undeclared Identifier,cout << branch;,error: 'branch' was not declared in this scope,Missing identifier,The program references branch without declaring it earlier.,"string branch = ""IT""; cout << branch;"
+CPP051,C++,Dataset,1,Undeclared Identifier,cout << semester;,error: 'semester' was not declared in this scope,Variable missing,The variable semester is not defined before use.,int semester = 6; cout << semester;
+CPP052,C++,Dataset,1,Undeclared Identifier,cout << section;,error: 'section' was not declared in this scope,Variable used before declaration,The identifier section does not exist when accessed.,char section = 'A'; cout << section;
+CPP053,C++,Dataset,1,Undeclared Identifier,cout << subjectCode;,error: 'subjectCode' was not declared in this scope,Undeclared variable,The variable subjectCode was not declared anywhere in the code.,int subjectCode = 101; cout << subjectCode;
+CPP054,C++,Dataset,1,Undeclared Identifier,cout << teacher;,error: 'teacher' was not declared in this scope,Variable not defined,The compiler cannot resolve teacher since it has not been declared.,"string teacher = ""Dr Rao""; cout << teacher;"
+CPP055,C++,Dataset,1,Undeclared Identifier,cout << classroom;,error: 'classroom' was not declared in this scope,Variable referenced before declaration,The identifier classroom is used without defining it first.,int classroom = 202; cout << classroom;
+CPP056,C++,Dataset,1,Undeclared Identifier,cout << building;,error: 'building' was not declared in this scope,Variable not declared,The program attempts to use building but it does not exist yet.,"string building = ""Block A""; cout << building;"
+CPP057,C++,Dataset,1,Undeclared Identifier,cout << campus;,error: 'campus' was not declared in this scope,Variable used without definition,The variable campus has not been declared in the program.,"string campus = ""Main""; cout << campus;"
+CPP058,C++,Dataset,1,Undeclared Identifier,cout << university;,error: 'university' was not declared in this scope,Missing variable declaration,The identifier university is used before declaring it.,"string university = ""XYZ""; cout << university;"
+CPP059,C++,Dataset,1,Undeclared Identifier,cout << course;,error: 'course' was not declared in this scope,Variable missing,The compiler cannot find a variable called course.,"string course = ""Programming""; cout << course;"
+CPP060,C++,Dataset,1,Undeclared Identifier,cout << module;,error: 'module' was not declared in this scope,Variable not defined,The variable module is referenced before declaration.,"string module = ""OOP""; cout << module;"
+CPP061,C++,Dataset,1,Undeclared Identifier,cout << lesson;,error: 'lesson' was not declared in this scope,Undeclared identifier,The identifier lesson is used but not declared anywhere.,"string lesson = ""Pointers""; cout << lesson;"
+CPP062,C++,Dataset,1,Undeclared Identifier,cout << topic;,error: 'topic' was not declared in this scope,Missing variable,The program tries to print topic but it was never defined.,"string topic = ""Arrays""; cout << topic;"
+CPP063,C++,Dataset,1,Undeclared Identifier,cout << chapter;,error: 'chapter' was not declared in this scope,Variable referenced before declaration,The identifier chapter is used before defining it.,int chapter = 3; cout << chapter;
+CPP064,C++,Dataset,1,Undeclared Identifier,cout << pageNumber;,error: 'pageNumber' was not declared in this scope,Undeclared variable,The variable pageNumber has not been declared earlier.,int pageNumber = 45; cout << pageNumber;
+CPP065,C++,Dataset,1,Undeclared Identifier,cout << paragraph;,error: 'paragraph' was not declared in this scope,Variable not defined,The compiler cannot resolve the identifier paragraph.,int paragraph = 2; cout << paragraph;
+CPP066,C++,Dataset,1,Undeclared Identifier,cout << lineNumber;,error: 'lineNumber' was not declared in this scope,Missing declaration,The identifier lineNumber is used without declaration.,int lineNumber = 10; cout << lineNumber;
+CPP067,C++,Dataset,1,Undeclared Identifier,cout << record;,error: 'record' was not declared in this scope,Variable missing,The variable record has not been declared before use.,int record = 1; cout << record;
+CPP068,C++,Dataset,1,Undeclared Identifier,cout << entry;,error: 'entry' was not declared in this scope,Identifier not defined,The compiler cannot find the variable entry.,int entry = 5; cout << entry;
+CPP069,C++,Dataset,1,Undeclared Identifier,cout << logData;,error: 'logData' was not declared in this scope,Variable referenced before declaration,The variable logData is used before defining it.,int logData = 1; cout << logData;
+CPP070,C++,Dataset,1,Undeclared Identifier,cout << report;,error: 'report' was not declared in this scope,Variable not declared,The program tries to access report but it has not been declared.,"string report = ""Annual""; cout << report;"
+CPP071,C++,Dataset,1,Undeclared Identifier,cout << score;,error: 'score' was not declared in this scope,Variable used before declaration,The variable score is referenced without being declared earlier in the program.,int score = 95; cout << score;
+CPP072,C++,Dataset,1,Undeclared Identifier,cout << marks;,error: 'marks' was not declared in this scope,Variable not declared,The identifier marks is used before defining it.,int marks = 80; cout << marks;
+CPP073,C++,Dataset,1,Undeclared Identifier,cout << grade;,error: 'grade' was not declared in this scope,Missing variable declaration,The variable grade does not exist in the program before use.,char grade = 'A'; cout << grade;
+CPP074,C++,Dataset,1,Undeclared Identifier,cout << temperature;,error: 'temperature' was not declared in this scope,Variable referenced before declaration,The program attempts to print temperature but it was never defined.,int temperature = 25; cout << temperature;
+CPP075,C++,Dataset,1,Undeclared Identifier,cout << humidity;,error: 'humidity' was not declared in this scope,Undeclared variable,The compiler cannot find the variable humidity.,int humidity = 60; cout << humidity;
+CPP076,C++,Dataset,1,Undeclared Identifier,cout << pressure;,error: 'pressure' was not declared in this scope,Variable missing,The variable pressure has not been declared before use.,int pressure = 101; cout << pressure;
+CPP077,C++,Dataset,1,Undeclared Identifier,cout << speed;,error: 'speed' was not declared in this scope,Identifier not defined,The identifier speed is referenced without definition.,int speed = 70; cout << speed;
+CPP078,C++,Dataset,1,Undeclared Identifier,cout << distance;,error: 'distance' was not declared in this scope,Variable used without declaration,The variable distance is used but not declared earlier.,int distance = 120; cout << distance;
+CPP079,C++,Dataset,1,Undeclared Identifier,cout << timeTaken;,error: 'timeTaken' was not declared in this scope,Missing variable,The program references timeTaken without defining it.,int timeTaken = 30; cout << timeTaken;
+CPP080,C++,Dataset,1,Undeclared Identifier,cout << average;,error: 'average' was not declared in this scope,Variable not declared,The compiler cannot locate the variable average.,float average = 75.5; cout << average;
+CPP081,C++,Dataset,1,Undeclared Identifier,cout << result;,error: 'result' was not declared in this scope,Undeclared identifier,The identifier result is used before being defined.,int result = 1; cout << result;
+CPP082,C++,Dataset,1,Undeclared Identifier,cout << output;,error: 'output' was not declared in this scope,Variable referenced before declaration,The variable output is accessed before declaration.,int output = 5; cout << output;
+CPP083,C++,Dataset,1,Undeclared Identifier,cout << dataValue;,error: 'dataValue' was not declared in this scope,Variable missing,The variable dataValue has not been declared previously.,int dataValue = 100; cout << dataValue;
+CPP084,C++,Dataset,1,Undeclared Identifier,cout << recordCount;,error: 'recordCount' was not declared in this scope,Identifier not defined,The compiler cannot resolve recordCount.,int recordCount = 15; cout << recordCount;
+CPP085,C++,Dataset,1,Undeclared Identifier,cout << totalUsers;,error: 'totalUsers' was not declared in this scope,Variable used before declaration,The variable totalUsers is used before being defined.,int totalUsers = 200; cout << totalUsers;
+CPP086,C++,Dataset,1,Undeclared Identifier,cout << activeUsers;,error: 'activeUsers' was not declared in this scope,Variable missing,The program references activeUsers but it was not declared.,int activeUsers = 150; cout << activeUsers;
+CPP087,C++,Dataset,1,Undeclared Identifier,cout << fileName;,error: 'fileName' was not declared in this scope,Undeclared variable,The variable fileName has not been declared earlier in the program.,"string fileName = ""data.txt""; cout << fileName;"
+CPP088,C++,Dataset,1,Undeclared Identifier,cout << fileSize;,error: 'fileSize' was not declared in this scope,Variable referenced before declaration,The identifier fileSize is used before defining it.,int fileSize = 2048; cout << fileSize;
+CPP089,C++,Dataset,1,Undeclared Identifier,cout << fileType;,error: 'fileType' was not declared in this scope,Missing variable declaration,The program attempts to use fileType without declaring it.,"string fileType = ""txt""; cout << fileType;"
+CPP090,C++,Dataset,1,Undeclared Identifier,cout << database;,error: 'database' was not declared in this scope,Variable not defined,The variable database is referenced before declaration.,"string database = ""MyDB""; cout << database;"
+CPP091,C++,Dataset,1,Undeclared Identifier,cout << server;,error: 'server' was not declared in this scope,Variable missing,The identifier server does not exist in the program.,"string server = ""localhost""; cout << server;"
+CPP092,C++,Dataset,1,Undeclared Identifier,cout << port;,error: 'port' was not declared in this scope,Variable used before declaration,The variable port is referenced before being defined.,int port = 8080; cout << port;
+CPP093,C++,Dataset,1,Undeclared Identifier,cout << connection;,error: 'connection' was not declared in this scope,Undeclared identifier,The program attempts to print connection but it was never declared.,int connection = 1; cout << connection;
+CPP094,C++,Dataset,1,Undeclared Identifier,cout << request;,error: 'request' was not declared in this scope,Variable not declared,The identifier request is used without declaration.,int request = 10; cout << request;
+CPP095,C++,Dataset,1,Undeclared Identifier,cout << response;,error: 'response' was not declared in this scope,Variable missing,The compiler cannot find the variable response.,int response = 200; cout << response;
+CPP096,C++,Dataset,1,Undeclared Identifier,cout << message;,error: 'message' was not declared in this scope,Variable referenced before declaration,The identifier message has not been declared earlier.,"string message = ""Hello""; cout << message;"
+CPP097,C++,Dataset,1,Undeclared Identifier,cout << notification;,error: 'notification' was not declared in this scope,Missing variable,The variable notification is used but not declared.,"string notification = ""Alert""; cout << notification;"
+CPP098,C++,Dataset,1,Undeclared Identifier,cout << alert;,error: 'alert' was not declared in this scope,Variable not defined,The program attempts to print alert without defining it.,"string alert = ""Warning""; cout << alert;"
+CPP099,C++,Dataset,1,Undeclared Identifier,cout << warning;,error: 'warning' was not declared in this scope,Undeclared variable,The identifier warning has not been declared previously.,"string warning = ""Low memory""; cout << warning;"
+CPP100,C++,Dataset,1,Undeclared Identifier,cout << status;,error: 'status' was not declared in this scope,Variable referenced before declaration,The program uses status before declaring it.,"string status = ""Success""; cout << status;"
+CPP101,C++,Dataset,2,Segmentation Fault,int *p; *p = 10;,Segmentation fault (core dumped),Dereferencing uninitialized pointer,Pointer p does not point to valid memory before being dereferenced.,int x; int *p=&x; *p=10;
+CPP102,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=5;,Segmentation fault,Null pointer dereference,The program tries to write to memory address 0 which is invalid.,int x; int *p=&x; *p=5;
+CPP103,C++,Dataset,2,Segmentation Fault,int arr[3]; cout<<arr[5];,Segmentation fault,Accessing memory outside array bounds,Index 5 is outside the allocated array of size 3.,int arr[3]; cout<<arr[2];
+CPP104,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; *p=4;,Segmentation fault,Using pointer after free,Memory pointed by p is deleted but still accessed.,int *p=new int; *p=4; delete p;
+CPP105,C++,Dataset,2,Segmentation Fault,int *p; cout<<*p;,Segmentation fault,Uninitialized pointer access,The pointer has no valid address assigned.,int x=5; int *p=&x; cout<<*p;
+CPP106,C++,Dataset,2,Segmentation Fault,"int arr[2]={1,2}; arr[10]=5;",Segmentation fault,Writing outside array bounds,The index exceeds allocated memory causing invalid access.,"int arr[2]={1,2}; arr[1]=5;"
+CPP107,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<*p;,Segmentation fault,Null pointer dereference,Attempting to read from a null pointer.,int x=3; int *p=&x; cout<<*p;
+CPP108,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; p[5]=10;,Segmentation fault,Accessing beyond allocated memory,Only 2 integers allocated but index 5 accessed.,int *p=new int[2]; p[1]=10;
+CPP109,C++,Dataset,2,Segmentation Fault,int *p; delete p;,Segmentation fault,Deleting uninitialized pointer,Pointer was never assigned valid memory.,int *p=new int; delete p;
+CPP110,C++,Dataset,2,Segmentation Fault,int arr[4]; cout<<arr[-1];,Segmentation fault,Invalid negative index,Accessing memory before array start.,int arr[4]; cout<<arr[0];
+CPP111,C++,Dataset,2,Segmentation Fault,"char *str=""Hello""; str[0]='h';",Segmentation fault,Modifying read-only memory,String literal memory is read-only.,"char str[]=""Hello""; str[0]='h';"
+CPP112,C++,Dataset,2,Segmentation Fault,int *p=nullptr; p[0]=5;,Segmentation fault,Null pointer array access,Pointer not pointing to allocated memory.,int x; int *p=&x; p[0]=5;
+CPP113,C++,Dataset,2,Segmentation Fault,int *p=new int[3]; delete[] p; p[1]=4;,Segmentation fault,Use after free,Accessing memory after deletion.,int *p=new int[3]; p[1]=4; delete[] p;
+CPP114,C++,Dataset,2,Segmentation Fault,int *p; p[0]=10;,Segmentation fault,Uninitialized pointer used as array,Pointer does not reference allocated memory.,int arr[1]; int *p=arr; p[0]=10;
+CPP115,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; cout<<*p;,Segmentation fault,Accessing freed memory,Pointer used after deletion.,int *p=new int; cout<<*p; delete p;
+CPP116,C++,Dataset,2,Segmentation Fault,int arr[3]; arr[4]=9;,Segmentation fault,Array index out of bounds,Accessing memory outside array limit.,int arr[3]; arr[2]=9;
+CPP117,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=7;,Segmentation fault,Null pointer write,Program attempts to write to invalid address.,int x; int *p=&x; *p=7;
+CPP118,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[3];,Segmentation fault,Out-of-bounds read,Reading beyond allocated array memory.,int arr[2]; cout<<arr[1];
+CPP119,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; delete[] p; cout<<p[0];,Segmentation fault,Use after free,Pointer referencing deallocated memory.,int *p=new int[2]; cout<<p[0]; delete[] p;
+CPP120,C++,Dataset,2,Segmentation Fault,int *p; *p=20;,Segmentation fault,Dereferencing garbage pointer,Pointer does not point to valid memory.,int x; int *p=&x; *p=20;
+CPP121,C++,Dataset,2,Segmentation Fault,int arr[1]; arr[5]=2;,Segmentation fault,Writing outside allocated array,Index beyond size causes invalid access.,int arr[1]; arr[0]=2;
+CPP122,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<p[2];,Segmentation fault,Null pointer indexing,Pointer not pointing to allocated memory.,int x; int *p=&x; cout<<p[0];
+CPP123,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; p[0]=5;,Segmentation fault,Access after delete,Memory freed but pointer reused.,int *p=new int; p[0]=5; delete p;
+CPP124,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[100];,Segmentation fault,Extreme out-of-bounds read,Access far beyond allocated memory.,int arr[2]; cout<<arr[1];
+CPP125,C++,Dataset,2,Segmentation Fault,int *p; cout<<p[1];,Segmentation fault,Uninitialized pointer indexing,Pointer contains random memory address.,int arr[2]; int *p=arr; cout<<p[1];
+CPP126,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; p[3]=1;,Segmentation fault,Out-of-bounds array write,Only 2 elements allocated but index 3 accessed.,int *p=new int[2]; p[1]=1;
+CPP127,C++,Dataset,2,Segmentation Fault,int *p=nullptr; delete p; *p=2;,Segmentation fault,Dereferencing null pointer,Null pointer used after delete.,int x; int *p=&x; *p=2;
+CPP128,C++,Dataset,2,Segmentation Fault,int arr[3]; cout<<arr[-2];,Segmentation fault,Negative index access,Access before array start.,int arr[3]; cout<<arr[0];
+CPP129,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; delete p;,Segmentation fault,Double free,Deleting same memory twice leads to crash.,int *p=new int; delete p;
+CPP130,C++,Dataset,2,Segmentation Fault,int *p; p[10]=4;,Segmentation fault,Invalid pointer indexing,Pointer does not reference allocated array.,int arr[11]; int *p=arr; p[10]=4;
+CPP131,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<*p;,Segmentation fault,Null pointer dereference,Attempting to read invalid memory location.,int x; int *p=&x; cout<<*p;
+CPP132,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[3]=1;,Segmentation fault,Out-of-bounds write,Access beyond array size.,int arr[2]; arr[1]=1;
+CPP133,C++,Dataset,2,Segmentation Fault,int *p=new int[1]; p[2]=5;,Segmentation fault,Invalid array access,Only 1 element allocated but index 2 accessed.,int *p=new int[1]; p[0]=5;
+CPP134,C++,Dataset,2,Segmentation Fault,int *p; cout<<*p;,Segmentation fault,Dereferencing uninitialized pointer,Pointer not assigned valid address.,int x=4; int *p=&x; cout<<*p;
+CPP135,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[5];,Segmentation fault,Array index overflow,Attempting to read outside array memory.,int arr[2]; cout<<arr[1];
+CPP136,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; cout<<*p;,Segmentation fault,Use after free,Accessing memory after it has been freed.,int *p=new int; cout<<*p; delete p;
+CPP137,C++,Dataset,2,Segmentation Fault,int *p=nullptr; p[5]=9;,Segmentation fault,Null pointer indexing,Pointer points to invalid address.,int arr[6]; int *p=arr; p[5]=9;
+CPP138,C++,Dataset,2,Segmentation Fault,int *p; delete[] p;,Segmentation fault,Deleting unallocated memory,Pointer not initialized before delete.,int *p=new int[2]; delete[] p;
+CPP139,C++,Dataset,2,Segmentation Fault,int arr[3]; arr[10]=2;,Segmentation fault,Array overflow write,Accessing beyond array capacity.,int arr[3]; arr[2]=2;
+CPP140,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; cout<<p[5];,Segmentation fault,Out-of-bounds read,Index beyond allocated memory.,int *p=new int[2]; cout<<p[1];
+CPP141,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=9;,Segmentation fault,Null pointer write,Writing to invalid memory address.,int x; int *p=&x; *p=9;
+CPP142,C++,Dataset,2,Segmentation Fault,int arr[4]; cout<<arr[-3];,Segmentation fault,Negative indexing,Accessing memory before array start.,int arr[4]; cout<<arr[0];
+CPP143,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; p[0]=2;,Segmentation fault,Use after free,Pointer referencing deallocated memory.,int *p=new int; p[0]=2; delete p;
+CPP144,C++,Dataset,2,Segmentation Fault,int *p; p[1]=1;,Segmentation fault,Uninitialized pointer array access,Pointer has garbage address.,int arr[2]; int *p=arr; p[1]=1;
+CPP145,C++,Dataset,2,Segmentation Fault,int arr[1]; cout<<arr[4];,Segmentation fault,Array overflow read,Accessing memory beyond allocated array.,int arr[1]; cout<<arr[0];
+CPP146,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<p[0];,Segmentation fault,Null pointer access,Pointer not pointing to valid memory.,int x; int *p=&x; cout<<p[0];
+CPP147,C++,Dataset,2,Segmentation Fault,int *p=new int[3]; p[7]=1;,Segmentation fault,Out-of-bounds write,Index beyond allocated array size.,int *p=new int[3]; p[2]=1;
+CPP148,C++,Dataset,2,Segmentation Fault,int *p; cout<<p[5];,Segmentation fault,Invalid pointer indexing,Pointer not referencing allocated memory.,int arr[6]; int *p=arr; cout<<p[5];
+CPP149,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[8]=5;,Segmentation fault,Array overflow,Attempting to write far outside allocated array.,int arr[2]; arr[1]=5;
+CPP150,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; delete p;,Segmentation fault,Double free,Deleting the same memory twice causes crash.,int *p=new int; delete p;
+CPP151,C++,Dataset,2,Segmentation Fault,int *p; *p=1;,Segmentation fault,Dereferencing uninitialized pointer,Pointer does not point to valid memory before use.,int x; int *p=&x; *p=1;
+CPP152,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<*p;,Segmentation fault,Null pointer dereference,Attempting to read memory at address 0.,int x=5; int *p=&x; cout<<*p;
+CPP153,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[4]=2;,Segmentation fault,Array index out of bounds,Writing beyond allocated array memory.,int arr[2]; arr[1]=2;
+CPP154,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; *p=2;,Segmentation fault,Use after free,Pointer used after its memory is deleted.,int *p=new int; *p=2; delete p;
+CPP155,C++,Dataset,2,Segmentation Fault,int arr[3]; cout<<arr[6];,Segmentation fault,Out-of-bounds read,Attempting to read outside array memory.,int arr[3]; cout<<arr[2];
+CPP156,C++,Dataset,2,Segmentation Fault,int *p=nullptr; p[1]=4;,Segmentation fault,Null pointer indexing,Pointer not pointing to allocated memory.,int arr[2]; int *p=arr; p[1]=4;
+CPP157,C++,Dataset,2,Segmentation Fault,int *p; cout<<p[2];,Segmentation fault,Uninitialized pointer access,Pointer contains random memory address.,int arr[3]; int *p=arr; cout<<p[2];
+CPP158,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; p[10]=5;,Segmentation fault,Array overflow,Accessing memory beyond allocated size.,int *p=new int[2]; p[1]=5;
+CPP159,C++,Dataset,2,Segmentation Fault,int arr[1]; arr[3]=7;,Segmentation fault,Out-of-bounds write,Index exceeds array size.,int arr[1]; arr[0]=7;
+CPP160,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=10;,Segmentation fault,Null pointer write,Writing to invalid memory location.,int x; int *p=&x; *p=10;
+CPP161,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; cout<<*p;,Segmentation fault,Use after delete,Memory accessed after being freed.,int *p=new int; cout<<*p; delete p;
+CPP162,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[-2];,Segmentation fault,Negative index access,Accessing memory before array start.,int arr[2]; cout<<arr[0];
+CPP163,C++,Dataset,2,Segmentation Fault,int *p=new int[1]; p[5]=8;,Segmentation fault,Out-of-bounds pointer access,Accessing element beyond allocated array.,int *p=new int[1]; p[0]=8;
+CPP164,C++,Dataset,2,Segmentation Fault,int *p; delete p;,Segmentation fault,Deleting uninitialized pointer,Pointer not assigned valid memory before delete.,int *p=new int; delete p;
+CPP165,C++,Dataset,2,Segmentation Fault,int *p=nullptr; p[2]=3;,Segmentation fault,Null pointer array access,Pointer not referencing valid array memory.,int arr[3]; int *p=arr; p[2]=3;
+CPP166,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[7]=1;,Segmentation fault,Array overflow write,Attempting to write outside allocated array.,int arr[2]; arr[1]=1;
+CPP167,C++,Dataset,2,Segmentation Fault,int *p; p[3]=6;,Segmentation fault,Pointer not initialized,Pointer indexing without valid memory allocation.,int arr[4]; int *p=arr; p[3]=6;
+CPP168,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; delete p;,Segmentation fault,Double free,Deleting same memory twice leads to crash.,int *p=new int; delete p;
+CPP169,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[9];,Segmentation fault,Array out-of-bounds read,Access beyond allocated memory.,int arr[2]; cout<<arr[1];
+CPP170,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<p[3];,Segmentation fault,Null pointer indexing,Pointer referencing invalid address.,int arr[4]; int *p=arr; cout<<p[3];
+CPP171,C++,Dataset,2,Segmentation Fault,int *p; *p=5;,Segmentation fault,Uninitialized pointer dereference,Pointer does not reference valid memory.,int x; int *p=&x; *p=5;
+CPP172,C++,Dataset,2,Segmentation Fault,int arr[3]; arr[6]=9;,Segmentation fault,Out-of-bounds array write,Writing beyond array size.,int arr[3]; arr[2]=9;
+CPP173,C++,Dataset,2,Segmentation Fault,int *p=new int[2]; delete[] p; p[1]=1;,Segmentation fault,Use after free,Accessing memory after deallocation.,int *p=new int[2]; p[1]=1; delete[] p;
+CPP174,C++,Dataset,2,Segmentation Fault,int *p; cout<<*p;,Segmentation fault,Dereferencing garbage pointer,Pointer contains random memory address.,int x=4; int *p=&x; cout<<*p;
+CPP175,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[5];,Segmentation fault,Array overflow read,Reading beyond array boundary.,int arr[2]; cout<<arr[1];
+CPP176,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=8;,Segmentation fault,Null pointer write,Attempting to write to address 0.,int x; int *p=&x; *p=8;
+CPP177,C++,Dataset,2,Segmentation Fault,int *p=new int[1]; p[2]=4;,Segmentation fault,Pointer index overflow,Index exceeds allocated array.,int *p=new int[1]; p[0]=4;
+CPP178,C++,Dataset,2,Segmentation Fault,int arr[4]; arr[10]=2;,Segmentation fault,Array overflow,Writing outside array bounds.,int arr[4]; arr[3]=2;
+CPP179,C++,Dataset,2,Segmentation Fault,int *p; cout<<p[4];,Segmentation fault,Uninitialized pointer indexing,Pointer contains random memory reference.,int arr[5]; int *p=arr; cout<<p[4];
+CPP180,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; *p=9;,Segmentation fault,Use after free,Memory accessed after deletion.,int *p=new int; *p=9; delete p;
+CPP181,C++,Dataset,2,Segmentation Fault,int arr[1]; arr[2]=6;,Segmentation fault,Array overflow,Access beyond allocated memory.,int arr[1]; arr[0]=6;
+CPP182,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<*p;,Segmentation fault,Null pointer read,Reading invalid memory address.,int x; int *p=&x; cout<<*p;
+CPP183,C++,Dataset,2,Segmentation Fault,int *p=new int[3]; p[9]=3;,Segmentation fault,Out-of-bounds write,Index exceeds allocated array size.,int *p=new int[3]; p[2]=3;
+CPP184,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[-1];,Segmentation fault,Negative index access,Attempting to read memory before array start.,int arr[2]; cout<<arr[0];
+CPP185,C++,Dataset,2,Segmentation Fault,int *p; p[5]=1;,Segmentation fault,Pointer not initialized,Pointer used without referencing valid memory.,int arr[6]; int *p=arr; p[5]=1;
+CPP186,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; delete p;,Segmentation fault,Double free,Deleting already freed memory.,int *p=new int; delete p;
+CPP187,C++,Dataset,2,Segmentation Fault,int arr[3]; arr[9]=7;,Segmentation fault,Array overflow write,Writing beyond array limit.,int arr[3]; arr[2]=7;
+CPP188,C++,Dataset,2,Segmentation Fault,int *p=nullptr; p[0]=3;,Segmentation fault,Null pointer indexing,Pointer referencing invalid memory address.,int x; int *p=&x; p[0]=3;
+CPP189,C++,Dataset,2,Segmentation Fault,int *p; cout<<*p;,Segmentation fault,Dereferencing uninitialized pointer,Pointer contains garbage address.,int x=1; int *p=&x; cout<<*p;
+CPP190,C++,Dataset,2,Segmentation Fault,int arr[2]; cout<<arr[6];,Segmentation fault,Array overflow read,Reading beyond array boundary.,int arr[2]; cout<<arr[1];
+CPP191,C++,Dataset,2,Segmentation Fault,int *p=new int[1]; p[3]=5;,Segmentation fault,Out-of-bounds pointer write,Accessing element outside allocated array.,int *p=new int[1]; p[0]=5;
+CPP192,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[8]=2;,Segmentation fault,Array overflow,Attempting to write beyond array memory.,int arr[2]; arr[1]=2;
+CPP193,C++,Dataset,2,Segmentation Fault,int *p=nullptr; cout<<p[4];,Segmentation fault,Null pointer indexing,Pointer referencing invalid memory.,int arr[5]; int *p=arr; cout<<p[4];
+CPP194,C++,Dataset,2,Segmentation Fault,int *p; p[1]=9;,Segmentation fault,Pointer not initialized,Pointer does not reference valid memory.,int arr[2]; int *p=arr; p[1]=9;
+CPP195,C++,Dataset,2,Segmentation Fault,int arr[3]; cout<<arr[7];,Segmentation fault,Out-of-bounds read,Reading memory beyond array size.,int arr[3]; cout<<arr[2];
+CPP196,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; cout<<*p;,Segmentation fault,Use after free,Memory accessed after deletion.,int *p=new int; cout<<*p; delete p;
+CPP197,C++,Dataset,2,Segmentation Fault,int *p=nullptr; *p=4;,Segmentation fault,Null pointer write,Writing to invalid memory location.,int x; int *p=&x; *p=4;
+CPP198,C++,Dataset,2,Segmentation Fault,int arr[2]; arr[9]=3;,Segmentation fault,Array overflow,Writing beyond allocated array size.,int arr[2]; arr[1]=3;
+CPP199,C++,Dataset,2,Segmentation Fault,int *p; cout<<p[8];,Segmentation fault,Uninitialized pointer indexing,Pointer not pointing to allocated array.,int arr[9]; int *p=arr; cout<<p[8];
+CPP200,C++,Dataset,2,Segmentation Fault,int *p=new int; delete p; *p=6;,Segmentation fault,Use after free,Pointer referencing deallocated memory.,int *p=new int; *p=6; delete p;
+CPP201,C++,Dataset,3,Divide by Zero,"int a=10,b=0; cout<<a/b;",Floating point exception (core dumped),Division by zero,"The variable b has value 0, so dividing by it causes a runtime crash.","int a=10,b=2; cout<<a/b;"
+CPP202,C++,Dataset,3,Divide by Zero,int x=5; cout<<x/0;,Division by zero runtime error,Constant zero divisor,The program directly divides a number by zero.,"int x=5,y=1; cout<<x/y;"
+CPP203,C++,Dataset,3,Divide by Zero,"int a=12,b=0; int c=a/b;",Floating point exception,Zero used as divisor,Variable b equals zero when performing division.,"int a=12,b=3; int c=a/b;"
+CPP204,C++,Dataset,3,Divide by Zero,"int n=20,m=0; cout<<n/m;",Runtime error: division by zero,Invalid divisor,"m equals zero, making division invalid.","int n=20,m=4; cout<<n/m;"
+CPP205,C++,Dataset,3,Divide by Zero,"int total=100,count=0; cout<<total/count;",Floating point exception,Zero denominator,Dividing by count when it is zero leads to crash.,"int total=100,count=5; cout<<total/count;"
+CPP206,C++,Dataset,3,Divide by Zero,"int a=15,b=0; int result=a/b;",Floating point exception,Denominator equals zero,Division operation fails due to zero divisor.,"int a=15,b=3; int result=a/b;"
+CPP207,C++,Dataset,3,Divide by Zero,int value=9; cout<<value/(value-9);,Floating point exception,Expression evaluates to zero,(value-9) becomes zero at runtime.,int value=9; cout<<value/(value-8);
+CPP208,C++,Dataset,3,Divide by Zero,"int x=30,y=0; cout<<x/y;",Runtime division by zero,Zero divisor variable,y is zero when used in division.,"int x=30,y=5; cout<<x/y;"
+CPP209,C++,Dataset,3,Divide by Zero,"int marks=80,students=0; cout<<marks/students;",Floating point exception,Invalid denominator,The variable students has value zero.,"int marks=80,students=4; cout<<marks/students;"
+CPP210,C++,Dataset,3,Divide by Zero,int a=8; cout<<a/(2-2);,Division by zero runtime error,Expression result is zero,(2-2) equals zero leading to invalid division.,int a=8; cout<<a/(2-1);
+CPP211,C++,Dataset,3,Divide by Zero,"int x=14,y=0; int z=x/y;",Floating point exception,Division with zero variable,y becomes zero before division.,"int x=14,y=2; int z=x/y;"
+CPP212,C++,Dataset,3,Divide by Zero,int num=50; cout<<num/(10-10);,Runtime division error,Expression equals zero,The denominator evaluates to zero.,int num=50; cout<<num/(10-9);
+CPP213,C++,Dataset,3,Divide by Zero,"int a=100,b=0; cout<<a/b;",Floating point exception,Zero divisor,Attempting to divide by zero.,"int a=100,b=10; cout<<a/b;"
+CPP214,C++,Dataset,3,Divide by Zero,"int speed=60,time=0; cout<<speed/time;",Runtime error,Zero denominator,Time variable equals zero during division.,"int speed=60,time=2; cout<<speed/time;"
+CPP215,C++,Dataset,3,Divide by Zero,int n=25; cout<<n/(5-5);,Floating point exception,Expression equals zero,(5-5) evaluates to zero causing error.,int n=25; cout<<n/(5-4);
+CPP216,C++,Dataset,3,Divide by Zero,"int total=45,count=0; int avg=total/count;",Runtime division by zero,Zero divisor variable,count equals zero when dividing.,"int total=45,count=3; int avg=total/count;"
+CPP217,C++,Dataset,3,Divide by Zero,"int x=10,y=0; cout<<x/y;",Floating point exception,Invalid division,Dividing by zero leads to runtime crash.,"int x=10,y=2; cout<<x/y;"
+CPP218,C++,Dataset,3,Divide by Zero,int a=20; cout<<a/(4-4);,Runtime error,Expression zero,(4-4) equals zero during execution.,int a=20; cout<<a/(4-3);
+CPP219,C++,Dataset,3,Divide by Zero,"int distance=100,time=0; cout<<distance/time;",Floating point exception,Denominator equals zero,Division operation invalid due to zero divisor.,"int distance=100,time=5; cout<<distance/time;"
+CPP220,C++,Dataset,3,Divide by Zero,"int p=18,q=0; cout<<p/q;",Runtime error,Zero denominator,q equals zero.,"int p=18,q=3; cout<<p/q;"
+CPP221,C++,Dataset,3,Divide by Zero,int x=40; cout<<x/(8-8);,Floating point exception,Expression equals zero,Denominator evaluates to zero.,int x=40; cout<<x/(8-7);
+CPP222,C++,Dataset,3,Divide by Zero,"int score=90,players=0; cout<<score/players;",Runtime division error,Zero divisor variable,Dividing by number of players when it is zero.,"int score=90,players=5; cout<<score/players;"
+CPP223,C++,Dataset,3,Divide by Zero,"int x=16,y=0; int r=x/y;",Floating point exception,Zero denominator,y equals zero causing crash.,"int x=16,y=4; int r=x/y;"
+CPP224,C++,Dataset,3,Divide by Zero,int value=10; cout<<value/(3-3);,Runtime error,Expression equals zero,(3-3) evaluates to zero.,int value=10; cout<<value/(3-2);
+CPP225,C++,Dataset,3,Divide by Zero,"int a=70,b=0; cout<<a/b;",Floating point exception,Invalid divisor,b equals zero during division.,"int a=70,b=7; cout<<a/b;"
+CPP226,C++,Dataset,3,Divide by Zero,int num=12; cout<<num/(6-6);,Runtime division error,Expression equals zero,Denominator becomes zero.,int num=12; cout<<num/(6-5);
+CPP227,C++,Dataset,3,Divide by Zero,"int x=50,y=0; cout<<x/y;",Floating point exception,Zero divisor,Attempting division by zero.,"int x=50,y=5; cout<<x/y;"
+CPP228,C++,Dataset,3,Divide by Zero,int n=32; cout<<n/(8-8);,Runtime error,Expression equals zero,(8-8) evaluates to zero.,int n=32; cout<<n/(8-7);
+CPP229,C++,Dataset,3,Divide by Zero,"int revenue=200,days=0; cout<<revenue/days;",Floating point exception,Zero denominator,Dividing by zero days.,"int revenue=200,days=4; cout<<revenue/days;"
+CPP230,C++,Dataset,3,Divide by Zero,"int a=45,b=0; cout<<a/b;",Runtime division error,Zero divisor,Division by zero leads to runtime failure.,"int a=45,b=5; cout<<a/b;"
+CPP231,C++,Dataset,3,Divide by Zero,int x=60; cout<<x/(12-12);,Floating point exception,Expression equals zero,Denominator becomes zero.,int x=60; cout<<x/(12-11);
+CPP232,C++,Dataset,3,Divide by Zero,"int total=500,items=0; cout<<total/items;",Runtime error,Zero divisor variable,items equals zero.,"int total=500,items=5; cout<<total/items;"
+CPP233,C++,Dataset,3,Divide by Zero,"int a=90,b=0; int c=a/b;",Floating point exception,Invalid denominator,Division with zero divisor.,"int a=90,b=9; int c=a/b;"
+CPP234,C++,Dataset,3,Divide by Zero,int num=25; cout<<num/(5-5);,Runtime error,Expression equals zero,(5-5) evaluates to zero.,int num=25; cout<<num/(5-4);
+CPP235,C++,Dataset,3,Divide by Zero,"int x=14,y=0; cout<<x/y;",Floating point exception,Zero divisor variable,y equals zero during division.,"int x=14,y=2; cout<<x/y;"
+CPP236,C++,Dataset,3,Divide by Zero,int n=100; cout<<n/(20-20);,Runtime division error,Expression equals zero,Denominator evaluates to zero.,int n=100; cout<<n/(20-19);
+CPP237,C++,Dataset,3,Divide by Zero,"int a=64,b=0; cout<<a/b;",Floating point exception,Division by zero,Zero used as divisor.,"int a=64,b=8; cout<<a/b;"
+CPP238,C++,Dataset,3,Divide by Zero,int val=10; cout<<val/(2-2);,Runtime error,Expression equals zero,(2-2) results in zero.,int val=10; cout<<val/(2-1);
+CPP239,C++,Dataset,3,Divide by Zero,"int x=99,y=0; cout<<x/y;",Floating point exception,Zero denominator,Division by zero at runtime.,"int x=99,y=9; cout<<x/y;"
+CPP240,C++,Dataset,3,Divide by Zero,int p=70; cout<<p/(7-7);,Runtime error,Expression equals zero,Denominator evaluates to zero.,int p=70; cout<<p/(7-6);
+CPP241,C++,Dataset,3,Divide by Zero,"int total=120,count=0; cout<<total/count;",Floating point exception,Zero divisor,Division performed with zero denominator.,"int total=120,count=6; cout<<total/count;"
+CPP242,C++,Dataset,3,Divide by Zero,"int x=22,y=0; cout<<x/y;",Runtime error,Zero divisor variable,y equals zero.,"int x=22,y=2; cout<<x/y;"
+CPP243,C++,Dataset,3,Divide by Zero,int a=36; cout<<a/(6-6);,Floating point exception,Expression equals zero,(6-6) equals zero.,int a=36; cout<<a/(6-5);
+CPP244,C++,Dataset,3,Divide by Zero,"int num=55,b=0; cout<<num/b;",Runtime error,Zero divisor,Attempting division with zero variable.,"int num=55,b=5; cout<<num/b;"
+CPP245,C++,Dataset,3,Divide by Zero,int x=40; cout<<x/(4-4);,Floating point exception,Expression equals zero,Denominator evaluates to zero.,int x=40; cout<<x/(4-3);
+CPP246,C++,Dataset,3,Divide by Zero,"int a=81,b=0; cout<<a/b;",Runtime division error,Zero denominator,Division operation invalid due to zero.,"int a=81,b=9; cout<<a/b;"
+CPP247,C++,Dataset,3,Divide by Zero,int val=100; cout<<val/(25-25);,Floating point exception,Expression equals zero,(25-25) evaluates to zero.,int val=100; cout<<val/(25-24);
+CPP248,C++,Dataset,3,Divide by Zero,"int x=30,y=0; cout<<x/y;",Runtime error,Zero divisor variable,y equals zero.,"int x=30,y=3; cout<<x/y;"
+CPP249,C++,Dataset,3,Divide by Zero,int n=48; cout<<n/(12-12);,Floating point exception,Expression equals zero,Denominator becomes zero.,int n=48; cout<<n/(12-11);
+CPP250,C++,Dataset,3,Divide by Zero,"int a=72,b=0; cout<<a/b;",Runtime division error,Zero divisor,Division by zero leads to runtime crash.,"int a=72,b=8; cout<<a/b;"
+CPP251,C++,Dataset,3,Divide by Zero,"int a=50,b=0; cout<<a/b;",Floating point exception,Zero divisor,Variable b equals zero during division.,"int a=50,b=5; cout<<a/b;"
+CPP252,C++,Dataset,3,Divide by Zero,int x=60; cout<<x/(6-6);,Runtime error,Expression equals zero,(6-6) becomes zero causing division error.,int x=60; cout<<x/(6-5);
+CPP253,C++,Dataset,3,Divide by Zero,"int marks=100,students=0; cout<<marks/students;",Floating point exception,Zero denominator,Students variable equals zero.,"int marks=100,students=10; cout<<marks/students;"
+CPP254,C++,Dataset,3,Divide by Zero,"int n=20,m=0; cout<<n/m;",Runtime division error,Zero divisor,m is zero at runtime.,"int n=20,m=4; cout<<n/m;"
+CPP255,C++,Dataset,3,Divide by Zero,int a=30; cout<<a/(3-3);,Floating point exception,Expression equals zero,(3-3) evaluates to zero.,int a=30; cout<<a/(3-2);
+CPP256,C++,Dataset,3,Divide by Zero,"int p=45,q=0; cout<<p/q;",Runtime error,Zero divisor,Division attempted with zero denominator.,"int p=45,q=9; cout<<p/q;"
+CPP257,C++,Dataset,3,Divide by Zero,int value=25; cout<<value/(5-5);,Floating point exception,Expression equals zero,Denominator evaluates to zero.,int value=25; cout<<value/(5-4);
+CPP258,C++,Dataset,3,Divide by Zero,"int x=80,y=0; cout<<x/y;",Runtime division error,Zero divisor variable,y equals zero.,"int x=80,y=8; cout<<x/y;"
+CPP259,C++,Dataset,3,Divide by Zero,"int a=12,b=0; int c=a/b;",Floating point exception,Zero denominator,Division operation invalid.,"int a=12,b=3; int c=a/b;"
+CPP260,C++,Dataset,3,Divide by Zero,"int total=200,count=0; cout<<total/count;",Runtime error,Zero divisor,Count equals zero.,"int total=200,count=4; cout<<total/count;"
+CPP261,C++,Dataset,3,Divide by Zero,int x=44; cout<<x/(11-11);,Floating point exception,Expression equals zero,(11-11) becomes zero.,int x=44; cout<<x/(11-10);
+CPP262,C++,Dataset,3,Divide by Zero,"int speed=90,time=0; cout<<speed/time;",Runtime division error,Zero denominator,Time variable equals zero.,"int speed=90,time=3; cout<<speed/time;"
+CPP263,C++,Dataset,3,Divide by Zero,"int a=27,b=0; cout<<a/b;",Floating point exception,Zero divisor,Division by zero variable.,"int a=27,b=3; cout<<a/b;"
+CPP264,C++,Dataset,3,Divide by Zero,int x=70; cout<<x/(7-7);,Runtime error,Expression equals zero,Denominator evaluates to zero.,int x=70; cout<<x/(7-6);
+CPP265,C++,Dataset,3,Divide by Zero,"int revenue=500,days=0; cout<<revenue/days;",Floating point exception,Zero divisor,Days variable equals zero.,"int revenue=500,days=5; cout<<revenue/days;"
+CPP266,C++,Dataset,3,Divide by Zero,"int a=16,b=0; cout<<a/b;",Runtime division error,Zero denominator,Attempt to divide by zero.,"int a=16,b=4; cout<<a/b;"
+CPP267,C++,Dataset,3,Divide by Zero,int n=100; cout<<n/(10-10);,Floating point exception,Expression equals zero,(10-10) evaluates to zero.,int n=100; cout<<n/(10-9);
+CPP268,C++,Dataset,3,Divide by Zero,"int x=33,y=0; cout<<x/y;",Runtime error,Zero divisor,y equals zero during division.,"int x=33,y=3; cout<<x/y;"
+CPP269,C++,Dataset,3,Divide by Zero,"int a=18,b=0; int r=a/b;",Floating point exception,Zero denominator,Division invalid due to zero.,"int a=18,b=6; int r=a/b;"
+CPP270,C++,Dataset,3,Divide by Zero,int value=40; cout<<value/(8-8);,Runtime division error,Expression equals zero,(8-8) equals zero.,int value=40; cout<<value/(8-7);
+CPP271,C++,Dataset,3,Divide by Zero,"int total=100,count=0; cout<<total/count;",Floating point exception,Zero divisor,Count equals zero.,"int total=100,count=5; cout<<total/count;"
+CPP272,C++,Dataset,3,Divide by Zero,int x=75; cout<<x/(15-15);,Runtime error,Expression equals zero,Denominator evaluates to zero.,int x=75; cout<<x/(15-14);
+CPP273,C++,Dataset,3,Divide by Zero,"int a=9,b=0; cout<<a/b;",Floating point exception,Zero denominator,Division by zero variable.,"int a=9,b=3; cout<<a/b;"
+CPP274,C++,Dataset,3,Divide by Zero,"int distance=120,time=0; cout<<distance/time;",Runtime division error,Zero divisor,Time variable equals zero.,"int distance=120,time=6; cout<<distance/time;"
+CPP275,C++,Dataset,3,Divide by Zero,int num=45; cout<<num/(9-9);,Floating point exception,Expression equals zero,(9-9) evaluates to zero.,int num=45; cout<<num/(9-8);
+CPP276,C++,Dataset,3,Divide by Zero,"int x=64,y=0; cout<<x/y;",Runtime error,Zero divisor,Attempt to divide by zero.,"int x=64,y=8; cout<<x/y;"
+CPP277,C++,Dataset,3,Divide by Zero,"int a=36,b=0; cout<<a/b;",Floating point exception,Zero denominator,Division invalid due to zero.,"int a=36,b=6; cout<<a/b;"
+CPP278,C++,Dataset,3,Divide by Zero,int p=55; cout<<p/(11-11);,Runtime division error,Expression equals zero,(11-11) becomes zero.,int p=55; cout<<p/(11-10);
+CPP279,C++,Dataset,3,Divide by Zero,"int marks=300,students=0; cout<<marks/students;",Floating point exception,Zero divisor,Students variable equals zero.,"int marks=300,students=30; cout<<marks/students;"
+CPP280,C++,Dataset,3,Divide by Zero,"int x=28,y=0; cout<<x/y;",Runtime error,Zero denominator,y equals zero.,"int x=28,y=4; cout<<x/y;"
+CPP281,C++,Dataset,3,Divide by Zero,int n=90; cout<<n/(9-9);,Floating point exception,Expression equals zero,Denominator evaluates to zero.,int n=90; cout<<n/(9-8);
+CPP282,C++,Dataset,3,Divide by Zero,"int a=81,b=0; cout<<a/b;",Runtime division error,Zero divisor,Division attempted with zero.,"int a=81,b=9; cout<<a/b;"
+CPP283,C++,Dataset,3,Divide by Zero,int x=22; cout<<x/(11-11);,Floating point exception,Expression equals zero,(11-11) evaluates to zero.,int x=22; cout<<x/(11-10);
+CPP284,C++,Dataset,3,Divide by Zero,"int revenue=1000,days=0; cout<<revenue/days;",Runtime error,Zero divisor,Days variable equals zero.,"int revenue=1000,days=10; cout<<revenue/days;"
+CPP285,C++,Dataset,3,Divide by Zero,"int a=48,b=0; cout<<a/b;",Floating point exception,Zero denominator,Division by zero variable.,"int a=48,b=6; cout<<a/b;"
+CPP286,C++,Dataset,3,Divide by Zero,int x=72; cout<<x/(12-12);,Runtime division error,Expression equals zero,(12-12) equals zero.,int x=72; cout<<x/(12-11);
+CPP287,C++,Dataset,3,Divide by Zero,"int value=30,y=0; cout<<value/y;",Floating point exception,Zero divisor,y equals zero during division.,"int value=30,y=3; cout<<value/y;"
+CPP288,C++,Dataset,3,Divide by Zero,"int a=66,b=0; cout<<a/b;",Runtime error,Zero denominator,Division attempted with zero variable.,"int a=66,b=6; cout<<a/b;"
+CPP289,C++,Dataset,3,Divide by Zero,int n=54; cout<<n/(6-6);,Floating point exception,Expression equals zero,(6-6) becomes zero.,int n=54; cout<<n/(6-5);
+CPP290,C++,Dataset,3,Divide by Zero,"int score=200,players=0; cout<<score/players;",Runtime division error,Zero divisor,Players variable equals zero.,"int score=200,players=10; cout<<score/players;"
+CPP291,C++,Dataset,3,Divide by Zero,"int x=99,y=0; cout<<x/y;",Floating point exception,Zero denominator,Division by zero variable.,"int x=99,y=9; cout<<x/y;"
+CPP292,C++,Dataset,3,Divide by Zero,"int a=120,b=0; cout<<a/b;",Runtime error,Zero divisor,Attempting division with zero denominator.,"int a=120,b=12; cout<<a/b;"
+CPP293,C++,Dataset,3,Divide by Zero,int n=64; cout<<n/(8-8);,Floating point exception,Expression equals zero,(8-8) evaluates to zero.,int n=64; cout<<n/(8-7);
+CPP294,C++,Dataset,3,Divide by Zero,"int x=21,y=0; cout<<x/y;",Runtime division error,Zero divisor,y equals zero.,"int x=21,y=3; cout<<x/y;"
+CPP295,C++,Dataset,3,Divide by Zero,"int a=84,b=0; cout<<a/b;",Floating point exception,Zero denominator,Division by zero variable.,"int a=84,b=12; cout<<a/b;"
+CPP296,C++,Dataset,3,Divide by Zero,int val=40; cout<<val/(4-4);,Runtime error,Expression equals zero,(4-4) becomes zero.,int val=40; cout<<val/(4-3);
+CPP297,C++,Dataset,3,Divide by Zero,"int revenue=600,days=0; cout<<revenue/days;",Floating point exception,Zero divisor,Days variable equals zero.,"int revenue=600,days=6; cout<<revenue/days;"
+CPP298,C++,Dataset,3,Divide by Zero,"int a=27,b=0; cout<<a/b;",Runtime division error,Zero denominator,Division attempted with zero.,"int a=27,b=3; cout<<a/b;"
+CPP299,C++,Dataset,3,Divide by Zero,int x=18; cout<<x/(3-3);,Floating point exception,Expression equals zero,(3-3) evaluates to zero.,int x=18; cout<<x/(3-2);
+CPP300,C++,Dataset,3,Divide by Zero,"int total=100,count=0; cout<<total/count;",Runtime error,Zero divisor,Count variable equals zero.,"int total=100,count=5; cout<<total/count;"
+CPP301,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello"" }",expected ';' before '}',Missing semicolon,Statement must end with ;.,"int main(){ cout<<""Hello""; }"
+CPP302,C++,Dataset,4,Syntax Error,"int main( { cout<<""Hi""; }",expected ')' before '{',Missing parenthesis,Function definition missing ).,"int main(){ cout<<""Hi""; }"
+CPP303,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a; },expected ';' after expression,Missing semicolon,int a=5 must end with ;.,int main(){ int a=5; cout<<a; }
+CPP304,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello"";",expected '}' at end of input,Missing closing brace,Program block not closed.,"int main(){ cout<<""Hello""; }"
+CPP305,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2) cout<<a },expected ';' before '}',Missing semicolon,Statement missing semicolon.,int main(){ int a=5; if(a>2) cout<<a; }
+CPP306,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2 { cout<<a; } },expected ')',Missing parenthesis,Condition missing closing parenthesis.,int main(){ int a=5; if(a>2){ cout<<a; } }
+CPP307,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi""; }}",expected declaration before '}',Extra brace,One extra closing brace.,"int main(){ cout<<""Hi""; }"
+CPP308,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<< },expected primary-expression,Incomplete expression,Output statement unfinished.,int main(){ int a=5; cout<<a; }
+CPP309,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a },expected ';',Missing semicolons,Statements require semicolons.,int main(){ int a=5; cout<<a; }
+CPP310,C++,Dataset,4,Syntax Error,int main(){ for(int i=0 i<5;i++) cout<<i; },expected ';' before 'i',Missing semicolon in loop,Loop syntax incorrect.,int main(){ for(int i=0;i<5;i++) cout<<i; }
+CPP311,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP312,C++,Dataset,4,Syntax Error,int main(){ int a=; cout<<a; },expected primary-expression,Missing value,Variable assigned without value.,int main(){ int a=0; cout<<a; }
+CPP313,C++,Dataset,4,Syntax Error,int main(){ int a 5; cout<<a; },expected '=',Missing assignment operator,Assignment syntax incorrect.,int main(){ int a=5; cout<<a; }
+CPP314,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello }","missing terminating """,Unclosed string,String literal not closed.,"int main(){ cout<<""Hello""; }"
+CPP315,C++,Dataset,4,Syntax Error,int main(){ int a=5; if a>2 cout<<a; },expected '(',Missing parentheses,if condition requires parentheses.,int main(){ int a=5; if(a>2) cout<<a; }
+CPP316,C++,Dataset,4,Syntax Error,int main(){ int a=5; while(a<10 cout<<a; },expected ')',Missing parenthesis,Loop condition not closed.,int main(){ int a=5; while(a<10) cout<<a; }
+CPP317,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi"";",expected '}',Missing closing brace,Block not closed.,"int main(){ cout<<""Hi""; }"
+CPP318,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<; },expected expression,Invalid syntax,Output operator missing operand.,int main(){ int a=5; cout<<a; }
+CPP319,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<a; },expected '<<',Incorrect operator,Output operator mistyped.,int main(){ int a=5; cout<<a; }
+CPP320,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a; }},expected declaration before '}',Extra brace,Too many closing braces.,int main(){ int a=5; cout<<a; }
+CPP321,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement not terminated.,int main(){ int a=5; cout<<a; }
+CPP322,C++,Dataset,4,Syntax Error,int main(){ int a==5; cout<<a; },expected ';' before '==',Invalid assignment syntax,Double equals used incorrectly.,int main(){ int a=5; cout<<a; }
+CPP323,C++,Dataset,4,Syntax Error,int main(){ cout<<Hello; },Hello' not declared,Missing quotes,String must be inside quotes.,"int main(){ cout<<""Hello""; }"
+CPP324,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2) { cout<<a; },expected '}',Missing brace,Code block not closed.,int main(){ int a=5; if(a>2){ cout<<a; } }
+CPP325,C++,Dataset,4,Syntax Error,int main(){ for(int i=0;i<5;i++ cout<<i; },expected ')',Missing parenthesis,Loop syntax incomplete.,int main(){ for(int i=0;i<5;i++) cout<<i; }
+CPP326,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<endl },expected ';',Missing semicolon,Output statement incomplete.,int main(){ int a=5; cout<<a<<endl; }
+CPP327,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a; } },expected declaration before '}',Extra brace,Additional closing brace present.,int main(){ int a=5; cout<<a; }
+CPP328,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a;,expected '}',Missing brace,Block not closed properly.,int main(){ int a=5; cout<<a; }
+CPP329,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<; },expected expression,Missing operand,Output operator lacks value.,int main(){ int a=5; cout<<a; }
+CPP330,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP331,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello""; } }",expected declaration,Extra brace,One extra brace used.,"int main(){ cout<<""Hello""; }"
+CPP332,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<endl,expected ';',Missing semicolon,Output statement incomplete.,int main(){ int a=5; cout<<a<<endl; }
+CPP333,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2) cout<<a },expected ';',Missing semicolon,Statement not terminated.,int main(){ int a=5; if(a>2) cout<<a; }
+CPP334,C++,Dataset,4,Syntax Error,int main(){ int a=5; while(a<10 { cout<<a; } },expected ')',Missing parenthesis,Loop condition syntax wrong.,int main(){ int a=5; while(a<10){ cout<<a; } }
+CPP335,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi"";",expected '}',Missing closing brace,Block not closed.,"int main(){ cout<<""Hi""; }"
+CPP336,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a; },expected ';',Missing semicolon,Declaration not terminated.,int main(){ int a=5; cout<<a; }
+CPP337,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello }","missing terminating """,Unclosed string,String literal not closed.,"int main(){ cout<<""Hello""; }"
+CPP338,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<a; },expected '<<',Wrong operator,Output operator incorrect.,int main(){ int a=5; cout<<a; }
+CPP339,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement incomplete.,int main(){ int a=5; cout<<a; }
+CPP340,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2) { cout<<a; },expected '}',Missing brace,Code block not closed.,int main(){ int a=5; if(a>2){ cout<<a; } }
+CPP341,C++,Dataset,4,Syntax Error,int main(){ for(int i=0 i<3;i++) cout<<i; },expected ';',Missing semicolon in loop,Loop syntax incorrect.,int main(){ for(int i=0;i<3;i++) cout<<i; }
+CPP342,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<endl },expected ';',Missing semicolon,Output statement incomplete.,int main(){ int a=5; cout<<a<<endl; }
+CPP343,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP344,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a },expected ';',Missing semicolons,Syntax incomplete.,int main(){ int a=5; cout<<a; }
+CPP345,C++,Dataset,4,Syntax Error,int main(){ cout<<Hello; },Hello' not declared,Missing quotes,String must be quoted.,"int main(){ cout<<""Hello""; }"
+CPP346,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<; },expected expression,Missing operand,Output operator missing value.,int main(){ int a=5; cout<<a; }
+CPP347,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<< },expected expression,Incomplete expression,Output statement incomplete.,int main(){ int a=5; cout<<a; }
+CPP348,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP349,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi""; }}",expected declaration,Extra brace,Extra closing brace used.,"int main(){ cout<<""Hi""; }"
+CPP350,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a;,expected '}',Missing closing brace,Code block not closed.,int main(){ int a=5; cout<<a; }
+CPP351,C++,Dataset,4,Syntax Error,int main(){ int a=10 cout<<a; },expected ';',Missing semicolon,Declaration missing ;.,int main(){ int a=10; cout<<a; }
+CPP352,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello"" }",expected ';' before '}',Missing semicolon,Output statement must end with ;.,"int main(){ cout<<""Hello""; }"
+CPP353,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>3 cout<<a; },expected ')',Missing parenthesis,if condition not closed.,int main(){ int a=5; if(a>3) cout<<a; }
+CPP354,C++,Dataset,4,Syntax Error,int main(){ int a=5; while(a<10 { cout<<a; } },expected ')',Missing parenthesis,Loop condition not closed.,int main(){ int a=5; while(a<10){ cout<<a; } }
+CPP355,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi""; }}",expected declaration before '}',Extra brace,Too many closing braces.,"int main(){ cout<<""Hi""; }"
+CPP356,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<< },expected expression,Incomplete expression,Output operator missing value.,int main(){ int a=5; cout<<a; }
+CPP357,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a },expected ';',Missing semicolons,Two statements not separated.,int main(){ int a=5; cout<<a; }
+CPP358,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Output statement not terminated.,int main(){ int a=5; cout<<a; }
+CPP359,C++,Dataset,4,Syntax Error,int main(){ int a=; cout<<a; },expected primary-expression,Missing value,Variable assigned without value.,int main(){ int a=0; cout<<a; }
+CPP360,C++,Dataset,4,Syntax Error,int main(){ int a 5; cout<<a; },expected '=',Assignment syntax incorrect,Operator missing between variable and value.,int main(){ int a=5; cout<<a; }
+CPP361,C++,Dataset,4,Syntax Error,int main(){ cout<<Hello; },Hello' not declared,Missing quotes,String literal not in quotes.,"int main(){ cout<<""Hello""; }"
+CPP362,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<a; },expected '<<',Wrong operator,Output operator mistyped.,int main(){ int a=5; cout<<a; }
+CPP363,C++,Dataset,4,Syntax Error,int main(){ for(int i=0 i<5;i++) cout<<i; },expected ';',Missing semicolon in loop,Loop syntax incorrect.,int main(){ for(int i=0;i<5;i++) cout<<i; }
+CPP364,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello","missing terminating """,Unclosed string,String literal not closed.,"int main(){ cout<<""Hello""; }"
+CPP365,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2) { cout<<a; },expected '}',Missing brace,Block not properly closed.,int main(){ int a=5; if(a>2){ cout<<a; } }
+CPP366,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a; }},expected declaration before '}',Extra brace,Additional closing brace used.,int main(){ int a=5; cout<<a; }
+CPP367,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<endl },expected ';',Missing semicolon,Output statement incomplete.,int main(){ int a=5; cout<<a<<endl; }
+CPP368,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<; },expected expression,Missing operand,Output operator missing value.,int main(){ int a=5; cout<<a; }
+CPP369,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement incomplete.,int main(){ int a=5; cout<<a; }
+CPP370,C++,Dataset,4,Syntax Error,int main(){ for(int i=0;i<3;i++ cout<<i; },expected ')',Missing parenthesis,Loop syntax incomplete.,int main(){ for(int i=0;i<3;i++) cout<<i; }
+CPP371,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a },expected ';',Missing semicolon,Declaration not terminated.,int main(){ int a=5; cout<<a; }
+CPP372,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi"";",expected '}',Missing closing brace,Block not closed.,"int main(){ cout<<""Hi""; }"
+CPP373,C++,Dataset,4,Syntax Error,int main(){ int a=5; while(a<5 cout<<a; },expected ')',Missing parenthesis,Loop condition incorrect.,int main(){ int a=5; while(a<5) cout<<a; }
+CPP374,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<< },expected expression,Incomplete expression,Output operator missing operand.,int main(){ int a=5; cout<<a; }
+CPP375,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a; } },expected declaration,Extra brace,Too many braces used.,int main(){ int a=5; cout<<a; }
+CPP376,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP377,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a; },expected ';',Missing semicolon,Declaration not ended properly.,int main(){ int a=5; cout<<a; }
+CPP378,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a;,expected '}',Missing closing brace,Block not closed.,int main(){ int a=5; cout<<a; }
+CPP379,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<a; },expected '<<',Wrong operator,Output operator typed incorrectly.,int main(){ int a=5; cout<<a; }
+CPP380,C++,Dataset,4,Syntax Error,int main(){ cout<<Hello; },Hello' not declared,Missing quotes,String literal not quoted.,"int main(){ cout<<""Hello""; }"
+CPP381,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<<endl,expected ';',Missing semicolon,Output statement incomplete.,int main(){ int a=5; cout<<a<<endl; }
+CPP382,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement not terminated.,int main(){ int a=5; cout<<a; }
+CPP383,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a },expected ';',Missing semicolons,Statements not separated.,int main(){ int a=5; cout<<a; }
+CPP384,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<; },expected expression,Missing operand,Output operator lacks value.,int main(){ int a=5; cout<<a; }
+CPP385,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi""; }}",expected declaration,Extra brace,Additional closing brace used.,"int main(){ cout<<""Hi""; }"
+CPP386,C++,Dataset,4,Syntax Error,int main(){ int a=5; if(a>2 cout<<a; },expected ')',Missing parenthesis,if condition not closed.,int main(){ int a=5; if(a>2) cout<<a; }
+CPP387,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a<< },expected expression,Incomplete expression,Output missing operand.,int main(){ int a=5; cout<<a; }
+CPP388,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement incomplete.,int main(){ int a=5; cout<<a; }
+CPP389,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a; }},expected declaration,Extra brace,Too many braces used.,int main(){ int a=5; cout<<a; }
+CPP390,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement not terminated.,int main(){ int a=5; cout<<a; }
+CPP391,C++,Dataset,4,Syntax Error,int main(){ int a=5 cout<<a; },expected ';',Missing semicolon,Declaration incomplete.,int main(){ int a=5; cout<<a; }
+CPP392,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hello","missing terminating """,Unclosed string,String literal not closed.,"int main(){ cout<<""Hello""; }"
+CPP393,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a;,expected '}',Missing closing brace,Block not closed.,int main(){ int a=5; cout<<a; }
+CPP394,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a },expected ';',Missing semicolon,Statement termination missing.,int main(){ int a=5; cout<<a; }
+CPP395,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<a; },expected '<<',Wrong operator,Incorrect output operator.,int main(){ int a=5; cout<<a; }
+CPP396,C++,Dataset,4,Syntax Error,int main(){ cout<<Hello; },Hello' not declared,Missing quotes,String literal not quoted.,"int main(){ cout<<""Hello""; }"
+CPP397,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<; },expected expression,Missing operand,Output operator incomplete.,int main(){ int a=5; cout<<a; }
+CPP398,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a,expected ';',Missing semicolon,Statement incomplete.,int main(){ int a=5; cout<<a; }
+CPP399,C++,Dataset,4,Syntax Error,"int main(){ cout<<""Hi""; }}",expected declaration,Extra brace,Extra closing brace used.,"int main(){ cout<<""Hi""; }"
+CPP400,C++,Dataset,4,Syntax Error,int main(){ int a=5; cout<<a;,expected '}',Missing closing brace,Program block not closed.,int main(){ int a=5; cout<<a; }
+CPP401,C++,Dataset,5,Type Mismatch,"int a=""hello"";",invalid conversion from ‘const char*’ to ‘int’,Assigning string to int,A string literal cannot be stored in an integer variable.,"string a=""hello"";"
+CPP402,C++,Dataset,5,Type Mismatch,int a=5.7;,narrowing conversion,Assigning float to int,Floating value assigned to integer type.,float a=5.7;
+CPP403,C++,Dataset,5,Type Mismatch,string a=10;,conversion from ‘int’ to ‘string’ requested,Wrong variable type,Integer assigned to string directly.,string a=to_string(10);
+CPP404,C++,Dataset,5,Type Mismatch,int a=true;,warning: converting bool to int,Type mismatch,Boolean assigned to integer variable.,bool a=true;
+CPP405,C++,Dataset,5,Type Mismatch,"int a=""5"";",invalid conversion from ‘const char*’ to ‘int’,String used instead of number,String literal cannot be assigned to int.,int a=5;
+CPP406,C++,Dataset,5,Type Mismatch,"char c=""A"";",invalid conversion from ‘const char*’ to ‘char’,String assigned to char,Double quotes create string not char.,char c='A';
+CPP407,C++,Dataset,5,Type Mismatch,"int a=5; a=""hello"";",invalid conversion from ‘const char*’ to ‘int’,Reassigning wrong type,Assigning string value to int variable.,"string a=""hello"";"
+CPP408,C++,Dataset,5,Type Mismatch,"float x=""3.5"";",invalid conversion,String assigned to float,Float expects numeric value.,float x=3.5;
+CPP409,C++,Dataset,5,Type Mismatch,bool flag=10;,conversion warning,Integer assigned to bool,Non-boolean value assigned to boolean variable.,bool flag=true;
+CPP410,C++,Dataset,5,Type Mismatch,int a='hello';,multi-character character constant,Invalid char literal,Character constant must contain one character.,char a='h';
+CPP411,C++,Dataset,5,Type Mismatch,string name=5.5;,conversion error,Float assigned to string,String variable cannot directly store float.,string name=to_string(5.5);
+CPP412,C++,Dataset,5,Type Mismatch,int x=true;,conversion warning,Boolean assigned to int,Boolean converted implicitly.,bool x=true;
+CPP413,C++,Dataset,5,Type Mismatch,char c=65.5;,narrowing conversion,Float assigned to char,Character type expects integer or char.,char c='A';
+CPP414,C++,Dataset,5,Type Mismatch,"int a=""abc"";",invalid conversion,String assigned to integer,Data type mismatch occurs.,"string a=""abc"";"
+CPP415,C++,Dataset,5,Type Mismatch,"double d=""4.5"";",invalid conversion,String assigned to double,String literal incompatible with double.,double d=4.5;
+CPP416,C++,Dataset,5,Type Mismatch,"bool b=""true"";",invalid conversion,String assigned to bool,Boolean variable expects true/false not string.,bool b=true;
+CPP417,C++,Dataset,5,Type Mismatch,int a=3.14;,narrowing conversion,Float to int assignment,Decimal value truncated.,float a=3.14;
+CPP418,C++,Dataset,5,Type Mismatch,string s=true;,conversion error,Boolean assigned to string,Cannot store bool directly in string.,"string s=""true"";"
+CPP419,C++,Dataset,5,Type Mismatch,"char c=""B"";",invalid conversion,String assigned to char,Must use single quotes for char.,char c='B';
+CPP420,C++,Dataset,5,Type Mismatch,int num='A';,implicit conversion warning,Char assigned to int,Character converted to ASCII value.,char num='A';
+CPP421,C++,Dataset,5,Type Mismatch,"float f=""8.9"";",invalid conversion,String assigned to float,Numeric type required.,float f=8.9;
+CPP422,C++,Dataset,5,Type Mismatch,bool flag=2;,implicit conversion,Non-boolean value assigned,Boolean expects true or false.,bool flag=true;
+CPP423,C++,Dataset,5,Type Mismatch,"int a=""10"";",invalid conversion,String used instead of number,Cannot store string literal in int.,int a=10;
+CPP424,C++,Dataset,5,Type Mismatch,string name=100;,conversion error,Integer assigned to string,Must convert integer to string.,string name=to_string(100);
+CPP425,C++,Dataset,5,Type Mismatch,char letter=66;,implicit conversion,Integer assigned to char,ASCII value converted to char.,char letter='B';
+CPP426,C++,Dataset,5,Type Mismatch,"int value=""data"";",invalid conversion,String assigned to int,Type mismatch occurs.,"string value=""data"";"
+CPP427,C++,Dataset,5,Type Mismatch,"double d=""9.1"";",invalid conversion,String assigned to double,Numeric variable expects number.,double d=9.1;
+CPP428,C++,Dataset,5,Type Mismatch,string s=false;,conversion error,Boolean assigned to string,Direct assignment not allowed.,"string s=""false"";"
+CPP429,C++,Dataset,5,Type Mismatch,int a=4.8;,narrowing conversion,Float to int assignment,Decimal part lost.,float a=4.8;
+CPP430,C++,Dataset,5,Type Mismatch,"char c=""Z"";",invalid conversion,String assigned to char,Must use single quotes.,char c='Z';
+CPP431,C++,Dataset,5,Type Mismatch,"bool flag=""yes"";",invalid conversion,String assigned to bool,Boolean cannot store string.,bool flag=true;
+CPP432,C++,Dataset,5,Type Mismatch,"int x=""abc"";",invalid conversion,String assigned to integer,Type mismatch error.,"string x=""abc"";"
+CPP433,C++,Dataset,5,Type Mismatch,"float f=""2.3"";",invalid conversion,String assigned to float,Incorrect variable type used.,float f=2.3;
+CPP434,C++,Dataset,5,Type Mismatch,string s=3.5;,conversion error,Float assigned to string,Cannot directly assign float.,string s=to_string(3.5);
+CPP435,C++,Dataset,5,Type Mismatch,int a='B';,implicit conversion,Char assigned to int,Character converted to ASCII value.,char a='B';
+CPP436,C++,Dataset,5,Type Mismatch,double d=true;,implicit conversion,Boolean assigned to double,Type mismatch though conversion allowed.,bool d=true;
+CPP437,C++,Dataset,5,Type Mismatch,char c=3.5;,narrowing conversion,Float assigned to char,Character cannot store decimal value.,char c='3';
+CPP438,C++,Dataset,5,Type Mismatch,"int x=""25"";",invalid conversion,String assigned to int,Incorrect data type used.,int x=25;
+CPP439,C++,Dataset,5,Type Mismatch,string name=true;,conversion error,Boolean assigned to string,Wrong variable type used.,"string name=""true"";"
+CPP440,C++,Dataset,5,Type Mismatch,"float f=""7.7"";",invalid conversion,String assigned to float,Float requires numeric value.,float f=7.7;
+CPP441,C++,Dataset,5,Type Mismatch,int value=false;,implicit conversion,Boolean assigned to integer,Boolean converted to numeric value.,bool value=false;
+CPP442,C++,Dataset,5,Type Mismatch,"char c=""C"";",invalid conversion,String assigned to char,Must use character literal.,char c='C';
+CPP443,C++,Dataset,5,Type Mismatch,string s=50;,conversion error,Integer assigned to string,Conversion needed.,string s=to_string(50);
+CPP444,C++,Dataset,5,Type Mismatch,"double d=""10.2"";",invalid conversion,String assigned to double,Wrong data type used.,double d=10.2;
+CPP445,C++,Dataset,5,Type Mismatch,int a=5.9;,narrowing conversion,Float assigned to int,Decimal value truncated.,float a=5.9;
+CPP446,C++,Dataset,5,Type Mismatch,"bool flag=""false"";",invalid conversion,String assigned to bool,Boolean expects true/false literal.,bool flag=false;
+CPP447,C++,Dataset,5,Type Mismatch,"char letter=""D"";",invalid conversion,String assigned to char,Must use single quotes.,char letter='D';
+CPP448,C++,Dataset,5,Type Mismatch,"int num=""30"";",invalid conversion,String assigned to integer,Type mismatch occurs.,int num=30;
+CPP449,C++,Dataset,5,Type Mismatch,"float f=""6.6"";",invalid conversion,String assigned to float,Float requires numeric value.,float f=6.6;
+CPP450,C++,Dataset,5,Type Mismatch,string s=8;,conversion error,Integer assigned to string,Conversion required.,string s=to_string(8);
+CPP451,C++,Dataset,5,Type Mismatch,"int a=""50"";",invalid conversion from ‘const char*’ to ‘int’,String assigned to integer,Integer variables cannot store string literals.,int a=50;
+CPP452,C++,Dataset,5,Type Mismatch,"float x=""4.2"";",invalid conversion,String assigned to float,Float expects numeric value not string.,float x=4.2;
+CPP453,C++,Dataset,5,Type Mismatch,string name=20;,conversion error,Integer assigned to string,Integer must be converted to string.,string name=to_string(20);
+CPP454,C++,Dataset,5,Type Mismatch,"char c=""K"";",invalid conversion,String used instead of char,Character literals must use single quotes.,char c='K';
+CPP455,C++,Dataset,5,Type Mismatch,"bool flag=""true"";",invalid conversion,String assigned to boolean,Boolean variables only accept true/false.,bool flag=true;
+CPP456,C++,Dataset,5,Type Mismatch,int a=7.8;,narrowing conversion,Float assigned to integer,Decimal value lost when storing in int.,float a=7.8;
+CPP457,C++,Dataset,5,Type Mismatch,string s=false;,conversion error,Boolean assigned to string,String variable cannot store bool directly.,"string s=""false"";"
+CPP458,C++,Dataset,5,Type Mismatch,"double d=""11.5"";",invalid conversion,String assigned to double,Numeric variable requires numeric literal.,double d=11.5;
+CPP459,C++,Dataset,5,Type Mismatch,int num='A';,implicit conversion warning,Char assigned to int,Character converted to ASCII value.,char num='A';
+CPP460,C++,Dataset,5,Type Mismatch,char letter=90.5;,narrowing conversion,Float assigned to char,Character type cannot store decimal values.,char letter='Z';
+CPP461,C++,Dataset,5,Type Mismatch,"int a=""data"";",invalid conversion,String assigned to int,Data type mismatch between string and integer.,"string a=""data"";"
+CPP462,C++,Dataset,5,Type Mismatch,"float f=""9.3"";",invalid conversion,String assigned to float,Incorrect variable type used.,float f=9.3;
+CPP463,C++,Dataset,5,Type Mismatch,string name=true;,conversion error,Boolean assigned to string,Must convert bool to text.,"string name=""true"";"
+CPP464,C++,Dataset,5,Type Mismatch,int x='hello';,multi-character character constant,Invalid char literal,Character constant cannot contain multiple characters.,char x='h';
+CPP465,C++,Dataset,5,Type Mismatch,"double d=""6.8"";",invalid conversion,String assigned to double,Double variable expects numeric value.,double d=6.8;
+CPP466,C++,Dataset,5,Type Mismatch,bool flag=5;,implicit conversion,Integer assigned to bool,Non-zero integer converted to true.,bool flag=true;
+CPP467,C++,Dataset,5,Type Mismatch,"char c=""M"";",invalid conversion,String assigned to char,Char must use single quotes.,char c='M';
+CPP468,C++,Dataset,5,Type Mismatch,"int value=""88"";",invalid conversion,String assigned to int,Integer variable cannot store string.,int value=88;
+CPP469,C++,Dataset,5,Type Mismatch,"float f=""10.1"";",invalid conversion,String assigned to float,Float expects numeric literal.,float f=10.1;
+CPP470,C++,Dataset,5,Type Mismatch,string s=99;,conversion error,Integer assigned to string,Integer must be converted to string.,string s=to_string(99);
+CPP471,C++,Dataset,5,Type Mismatch,int a=6.3;,narrowing conversion,Float assigned to int,Fractional value truncated.,float a=6.3;
+CPP472,C++,Dataset,5,Type Mismatch,"char letter=""Q"";",invalid conversion,String assigned to char,Character literal required.,char letter='Q';
+CPP473,C++,Dataset,5,Type Mismatch,"bool b=""false"";",invalid conversion,String assigned to bool,Boolean variable cannot store string literal.,bool b=false;
+CPP474,C++,Dataset,5,Type Mismatch,"int x=""500"";",invalid conversion,String assigned to integer,Data type mismatch occurs.,int x=500;
+CPP475,C++,Dataset,5,Type Mismatch,"double d=""2.2"";",invalid conversion,String assigned to double,Incorrect data type used.,double d=2.2;
+CPP476,C++,Dataset,5,Type Mismatch,string s=3.3;,conversion error,Float assigned to string,Must convert numeric to string.,string s=to_string(3.3);
+CPP477,C++,Dataset,5,Type Mismatch,char c=66.8;,narrowing conversion,Float assigned to char,Decimal value incompatible with char.,char c='B';
+CPP478,C++,Dataset,5,Type Mismatch,"int num=""abc"";",invalid conversion,String assigned to integer,Incorrect variable type used.,"string num=""abc"";"
+CPP479,C++,Dataset,5,Type Mismatch,"float f=""3.14"";",invalid conversion,String assigned to float,Numeric variable requires numeric literal.,float f=3.14;
+CPP480,C++,Dataset,5,Type Mismatch,string text=true;,conversion error,Boolean assigned to string,Bool cannot directly convert to string.,"string text=""true"";"
+CPP481,C++,Dataset,5,Type Mismatch,int a=8.9;,narrowing conversion,Float assigned to int,Fractional value truncated.,float a=8.9;
+CPP482,C++,Dataset,5,Type Mismatch,"char c=""R"";",invalid conversion,String assigned to char,Must use single quotes.,char c='R';
+CPP483,C++,Dataset,5,Type Mismatch,"bool flag=""no"";",invalid conversion,String assigned to boolean,Boolean variable requires true/false.,bool flag=false;
+CPP484,C++,Dataset,5,Type Mismatch,"int number=""100"";",invalid conversion,String assigned to int,Integer variable cannot store string.,int number=100;
+CPP485,C++,Dataset,5,Type Mismatch,"double d=""7.7"";",invalid conversion,String assigned to double,Numeric variable expects number.,double d=7.7;
+CPP486,C++,Dataset,5,Type Mismatch,string s=77;,conversion error,Integer assigned to string,Must convert integer to string.,string s=to_string(77);
+CPP487,C++,Dataset,5,Type Mismatch,int x='B';,implicit conversion,Char assigned to integer,Character converted to ASCII value.,char x='B';
+CPP488,C++,Dataset,5,Type Mismatch,char c=97.2;,narrowing conversion,Float assigned to char,Character cannot hold decimal value.,char c='a';
+CPP489,C++,Dataset,5,Type Mismatch,"int value=""xyz"";",invalid conversion,String assigned to integer,Type mismatch occurs.,"string value=""xyz"";"
+CPP490,C++,Dataset,5,Type Mismatch,"float f=""1.1"";",invalid conversion,String assigned to float,Float variable requires numeric literal.,float f=1.1;
+CPP491,C++,Dataset,5,Type Mismatch,string name=false;,conversion error,Boolean assigned to string,Direct assignment not allowed.,"string name=""false"";"
+CPP492,C++,Dataset,5,Type Mismatch,int a=3.9;,narrowing conversion,Float assigned to integer,Decimal part lost in conversion.,float a=3.9;
+CPP493,C++,Dataset,5,Type Mismatch,"char letter=""S"";",invalid conversion,String assigned to char,Character literal requires single quotes.,char letter='S';
+CPP494,C++,Dataset,5,Type Mismatch,"bool flag=""1"";",invalid conversion,String assigned to bool,Boolean variable cannot hold string.,bool flag=true;
+CPP495,C++,Dataset,5,Type Mismatch,"int a=""75"";",invalid conversion,String assigned to int,Incorrect variable type used.,int a=75;
+CPP496,C++,Dataset,5,Type Mismatch,"double d=""4.4"";",invalid conversion,String assigned to double,Numeric variable required.,double d=4.4;
+CPP497,C++,Dataset,5,Type Mismatch,string s=12.5;,conversion error,Float assigned to string,Must convert numeric value to string.,string s=to_string(12.5);
+CPP498,C++,Dataset,5,Type Mismatch,char c=72.6;,narrowing conversion,Float assigned to char,Char cannot store decimal value.,char c='H';
+CPP499,C++,Dataset,5,Type Mismatch,"int x=""999"";",invalid conversion,String assigned to integer,Integer variable cannot store string literal.,int x=999;
+CPP500,C++,Dataset,5,Type Mismatch,string msg=1000;,conversion error,Integer assigned to string,Must convert integer to string first.,string msg=to_string(1000);
